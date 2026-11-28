@@ -2,6 +2,8 @@
  "title": "Googler專屬薪轉優惠",
  "lastModifiedDate": 1786524228598,
  "templateName": "cub-campaign-content-page",
+ "cssClassNames": "cub-campaignpage cub-page page basicpage",
+ "designPath": "/libs/settings/wcm/designs/default",
  "brandSlug": "",
  "componentsResourceTypes": [
   "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
@@ -19,8 +21,6 @@
   "cub-aem-cs/components/cub-content/cub-anchormenu/v1/cub-anchormenu"
  ],
  "htmlPageItems": [],
- "designPath": "/libs/settings/wcm/designs/default",
- "cssClassNames": "cub-campaignpage cub-page page basicpage",
  "language": "zh-TW",
  ":type": "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
  ":items": {
@@ -68,10 +68,10 @@
         ":type": "cub-aem-cs/components/container"
        }
       },
+      "classNames": "aem-xf",
       ":itemsOrder": [
        "root"
-      ],
-      "classNames": "aem-xf"
+      ]
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -3252,10 +3252,10 @@
         ":type": "cub-aem-cs/components/container"
        }
       },
+      "classNames": "aem-xf",
       ":itemsOrder": [
        "root"
-      ],
-      "classNames": "aem-xf"
+      ]
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -3694,10 +3694,10 @@
         ":type": "cub-aem-cs/components/container"
        }
       },
+      "classNames": "aem-xf",
       ":itemsOrder": [
        "root"
-      ],
-      "classNames": "aem-xf"
+      ]
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -3735,11 +3735,11 @@
         ":type": "nt:unstructured"
        }
       },
+      "classNames": "aem-xf",
       ":itemsOrder": [
        "root",
        "cq:metadata"
-      ],
-      "classNames": "aem-xf"
+      ]
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -3862,6 +3862,7 @@
             "alt": null
            }
           },
+          "alphaDomain": "www.cathaybk.com.tw",
           "socialMedias": [
            {
             "jcr:primaryType": "nt:unstructured",
@@ -3892,7 +3893,6 @@
             "text": "Linkedin"
            }
           ],
-          "alphaDomain": "www.cathaybk.com.tw",
           ":type": "cub-aem-cs/components/cub-content/cub-footer/v1/cub-footer"
          }
         },
@@ -3903,10 +3903,10 @@
         ":type": "cub-aem-cs/components/container"
        }
       },
+      "classNames": "aem-xf",
       ":itemsOrder": [
        "root"
-      ],
-      "classNames": "aem-xf"
+      ]
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
