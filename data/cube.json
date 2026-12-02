@@ -1,8 +1,9 @@
 {
  "title": "CUBE卡權益方案",
- "lastModifiedDate": 1795168522100,
- "htmlPageItems": [],
  "brandSlug": "",
+ "lastModifiedDate": 1796087257753,
+ "htmlPageItems": [],
+ "templateName": "cub-anchor-page",
  "componentsResourceTypes": [
   "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment",
   "cub-aem-cs/components/structures/cub-page/v1/cub-page",
@@ -18,7 +19,6 @@
   "nt:resource",
   "cub-aem-cs/components/cub-content/cub-anchormenu/v1/cub-anchormenu"
  ],
- "templateName": "cub-anchor-page",
  "designPath": "/libs/settings/wcm/designs/default",
  "cssClassNames": "cub-page page basicpage",
  "language": "zh-TW",
@@ -68,10 +68,10 @@
         ":type": "cub-aem-cs/components/container"
        }
       },
-      "classNames": "aem-xf",
       ":itemsOrder": [
        "root"
-      ]
+      ],
+      "classNames": "aem-xf"
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -189,21 +189,15 @@
            ],
            "jcr:created": 1749793429194,
            "pwaDisplay": "standalone",
-           "cq:lastModified": 1795168522100,
+           "cq:lastModified": 1796087257753,
            "theme": "cube",
            "pwaCachestrategy": "staleWhileRevalidate",
            "jcr:baseVersion": "6a62a7dc-39e1-4241-b674-0d104b7bf33e",
            "jcr:isCheckedOut": true,
            "jcr:uuid": "b4188665-e2a6-49b4-b071-0966e8d1d3f1",
-           "scheduledate": 1795503600000,
            "sling:resourceType": "cub-aem-cs/components/structures/cub-page/v1/cub-page",
            "initiatorId": "88002",
            "hideInSiteMap": "false"
-          },
-          "loginInfo": {
-           "loginlink": "https://www.cathaybk.com.tw/mybank/",
-           "enable": true,
-           "logintitle": "登入"
           },
           "siteMenu": [
            {
@@ -3227,6 +3221,11 @@
             "children": []
            }
           ],
+          "loginInfo": {
+           "loginlink": "https://www.cathaybk.com.tw/mybank/",
+           "enable": true,
+           "logintitle": "登入"
+          },
           ":type": "cub-aem-cs/components/cub-content/cub-header/v1/cub-header"
          }
         },
@@ -3236,10 +3235,10 @@
         ":type": "cub-aem-cs/components/container"
        }
       },
-      "classNames": "aem-xf",
       ":itemsOrder": [
        "root"
-      ]
+      ],
+      "classNames": "aem-xf"
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -3274,10 +3273,10 @@
         ":type": "cub-aem-cs/components/container"
        }
       },
-      "classNames": "aem-xf",
       ":itemsOrder": [
        "root"
-      ]
+      ],
+      "classNames": "aem-xf"
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -3307,11 +3306,6 @@
        "bottomSpace": 0,
        "pageTheme": "cube",
        "contentTrees": [
-        {
-         "jcr:primaryType": "nt:unstructured",
-         "anchorTarget": "japanrewards",
-         "title": "秋日遊"
-        },
         {
          "jcr:primaryType": "nt:unstructured",
          "anchorTarget": "FPC",
@@ -3493,7 +3487,6 @@
         "cub_experiencefragme_1916958314": "aem-GridColumn aem-GridColumn--default--12",
         "cub_experiencefragme_372861707": "aem-GridColumn aem-GridColumn--default--12",
         "cub_experiencefragme_577432954": "aem-GridColumn aem-GridColumn--default--12",
-        "cub_experiencefragme_227985757": "aem-GridColumn aem-GridColumn--default--12",
         "cub_experiencefragme_1462845899": "aem-GridColumn aem-GridColumn--default--12",
         "cub_experiencefragme": "aem-GridColumn aem-GridColumn--default--12",
         "cub_experiencefragme_1955560120": "aem-GridColumn aem-GridColumn--default--12",
@@ -3502,767 +3495,6 @@
        },
        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
        ":items": {
-        "cub_experiencefragme_227985757": {
-         "experienceFragment": {
-          "id": "experiencefragment-20a2b0f130",
-          "localizedFragmentVariationPath": "/content/experience-fragments/cub-aem-cs/zh-tw/cube-list1/master713/jcr:content",
-          "configured": true,
-          "dataLayer": {
-           "experiencefragment-20a2b0f130": {
-            "@type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-            "repo:modifyDate": "2026-09-23T07:35:41Z"
-           }
-          },
-          ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-          ":items": {
-           "root": {
-            "columnCount": 12,
-            "columnClassNames": {
-             "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
-            },
-            "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
-            ":items": {
-             "cub_cubelisttitle_co": {
-              "anchorKey": "japanrewards",
-              "mainTitle": "<h3 class=\"text-2xl font-cathay-medium mb-4\" style=\"font-size: 28.0px;\">秋日遊&nbsp;<img src=\"/content/dam/cub-aem-cs/Image/Personal/product/credit-card/cube-list/treepoint.svg\" width=\"36\" style=\"display: inline;\"></h3>\r\n<p><b>適用期間：2026/10/1~2026/11/30</b></p>\r\n<p>自2024年2月1日起於特約商店分期付款消費（含提前結清），僅適用原一般消費0.3%回饋。</p>\r\n<p style=\"color: rgb(74,112,86); font-size: 28.0px; font-weight: bold;\">3%~8%</p>\r\n<p>&nbsp;</p>\r\n<p style=\"color: rgb(0,176,80); font-size: 24.0px; font-weight: bold;\">CUBE信用卡《秋日遊》秋季驚喜登場</p>\r\n<p style=\"color: rgb(0,176,80); font-size: 24.0px; font-weight: bold;\">精彩日本每一刻</p>\r\n<p>&nbsp;</p>\r\n<p style=\"font-size: 20.0px; font-weight: bold;\">《秋日遊》<a href=\"https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/product/japanrewards/index.html\" class=\"text-cathay-green cursor-pointer underline hover:text-cathay-greenDark\">活動網頁</a>詳情&gt;&gt;</p>\r\n",
-              "paragraphNoticeType": "large",
-              "paragraphNoticeTitle": "注意事項",
-              "paragraphNoticeContent": "<p><b>CUBE信用卡「秋日遊」權益方案說明：</b></p>\r\n<ol class=\"ps-[29px] list-decimal my-4\">\r\n<li>「秋日遊」權益方案適用期間：2026/10/1-2026/11/30，CUBE信用卡權益方案每正卡人每日限變更一次 (固定回饋另依該權益方案注意事項說明)，附卡適用方案依正卡持卡人設定為準。本活動僅限使用CUBE信用卡消費，皆不含CUBE簽帳金融卡。</li>\r\n<li>「秋日遊」權益方案屆期時，若權益方案仍為「秋日遊」，本行系統將於2026/12/1 00:00～02:00自動切換為「集精選」權益方案，若當日有切換權益需求，請於02:00後進行切換。</li>\r\n<li>CUBE信用卡「秋日遊」之一般消費、指定消費回饋通路及CUBE信用卡權益相關注意事項，請詳閱<a href=\"https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list\">國泰世華CUBE信用卡權益</a>說明。</li>\r\n<li>小樹點(信用卡)點數價值為1點等值NT$1，CUBE信用卡於每筆消費請款入帳後，依該筆消費之授權日判斷適用權益方案、符合之優惠券，以各別回饋率計算小樹點(信用卡)並依小數點第一位四捨五入至整數位，並於次二日(遇假日順延)回饋至正卡人信用卡帳戶，實際回饋時間依本行作業時間為準。</li>\r\n<li>參加「秋日遊」指定商戶之 CUBE App 領優惠券活動，卡友須於活動期間登入本行 CUBE App「CUBE 優惠券專區」完成優惠券領取，且僅限於優惠券領取日（含）後之新增消費始得列入回饋計算；回饋適用通路、回饋條件及注意事項悉依各優惠券頁面說明為準；優惠券採個別領取、分開計算且各券回饋上限不同，詳細內容請參閱各優惠券說明；財富管理貴賓秋日遊專屬任務活動，任務獎勵之滿額回饋屬後返活動，詳細內容請參閱活動網頁說明。</li>\r\n<li>CUBE信用卡權益方案之「指定消費」（包含「秋日遊」之指定品牌／通路消費）或「優惠券」消費，限直接使用CUBE信用卡刷卡或使用該卡加入Apple Pay /Samsung Pay/Google Pay/Garmin Pay等行動支付工具之消費，皆不含透過綠界支付平台、藍新支付平台、91APP或其它第三方支付平台之交易，亦不含透過綁定其他型態支付工具之消費(如：LINE Pay、街口支付、全盈+PAY、全支付、Pi錢包、橘子支付、歐付寶、icash pay、OPEN錢包、My FamiPay、悠遊付、ezPay、GOMAJI Pay、friday wallet、PayPal、支付寶等)。Klook 指定日本商品消費5%回饋限直接使用CUBE信用卡刷卡之消費，不含將該卡加入Apple Pay付款、亦不含LINE Pay、街口支付或其它第三方支付平台之交易。</li>\r\n</ol>\r\n<p><b>日本必逛＋遊日必備＋四大機場指定免稅店＋IP專賣店/人氣愛店</b></p>\r\n<ol class=\"ps-[29px] list-decimal my-4\">\r\n<li>本優惠限使用實體信用卡過卡或感應式刷卡(含使用該卡加入Apple Pay、Samsung Pay、Google Pay、Garmin Pay消費，且須為面對面交易，儲值不列入計算)，且商店請款時，商店之國別需為「日本」或適用消費幣別需為「日圓」。</li>\r\n<li>消費金額以各信用卡國際組織於匯率換算後入帳至持卡人帳單上之新臺幣為準，消費金額之計算以實際授權金額計算，凡特約商店所在地登記為國外者或交易(含辦理退款)之貨幣非為新臺幣者，交易須收取國外交易手續費，相關費用依信用卡約定條款第十六條國外交易授權結匯辦理，請參閱本行信用卡約定條款約定。</li>\r\n<li>回饋排除項目：醫療事業(包括但不限於就醫、醫學美容)、販賣機、飯店、電信、租車、交通、賭博、飛機/郵輪上之消費、未經主管機關核准之境外投資交易平台(包括但不限於eToro)、其他經本行公告排除之項目。</li>\r\n<li>消費依據特約商店與收單機構登錄之特約商店名稱判斷，不包含店中櫃。優惠通路依刷卡簽單或CUBE App消費資訊中所示商家資訊為準，非以發票上列示之商家名稱為依據。</li>\r\n<li>日本實體消費之各通路免稅資格、適用門檻、適用品項、辦理方式及其他相關規定，悉依日本政府最新免稅制度及各商店實際辦理規定為準；如日本免稅制度有所調整，依調整後之規定辦理。</li>\r\n</ol>\r\n<p><b>規劃海外旅遊(機票/訂房/行程)</b></p>\r\n<ol class=\"ps-[29px] list-decimal my-4\">\r\n<li>當您訂購旅遊商品(如國內外訂房、旅行社預訂飯店及行程)時，若採先訂後付或到店付款等支付方式，飯店可能會進行信用卡預授權，此時飯店還不會進行實際信用卡扣款交易，請務必留意需於飯店實際扣款當日切換為「秋日遊」權益方案，若實際扣款當日未切換為「秋日遊」權益，將導致該筆消費不適用「秋日遊」回饋方案，恕無法再以任何形式要求追溯或提供該筆刷卡金額之小樹點(信用卡)回饋。</li>\r\n<li>Hotels.com 專屬網頁訂房、Expedia 專屬網頁訂房、Trip.com、Agoda、Klook、KKday、Club Med等海外訂房平台進行訂房時，可能會有海外交易授權時間差問題，導致實際信用卡延遲授權或延遲扣款交易，且依各平台而有所不同，非本行系統原因所致，建議延長切換「秋日遊」權益方案時間。</li>\r\n<li>訂房平台若選擇到店付款，可能會以「飯店住宿」認列進行信用卡扣款交易，消費會不適用「秋日遊」權益。</li>\r\n<li>消費依據特約商店與收單機構登錄之特約商店名稱判斷。優惠通路依刷卡簽單或CUBE App消費資訊中所示商家資訊為準，非以發票上列示之商家名稱為依據。</li>\r\n</ol>\r\n<p><b>國內日系質感飯店</b></p>\r\n<ol class=\"ps-[29px] list-decimal my-4\">\r\n<li>限交易地點為臺灣之上述指定飯店消費，不包含同品牌於其他國家或地區之飯店、餐廳或其他通路消費。</li>\r\n<li>回饋適用之消費項目及範圍依各指定飯店活動頁面說明為準；各飯店之住宿、餐飲及其他館內消費如有不適用項目、指定付款方式或其他限制，依各飯店活動說明為準。</li>\r\n<li>透過第三方訂房平台、旅行社或其他第三方通路完成付款之交易，若非由活動指定飯店直接請款，恕不適用本活動回饋。</li>\r\n<li>住宿請依飯店實際訂房情況為準，恕不保證訂房。</li>\r\n<li>如採先訂後付、到店付款或其他非訂房當下完成扣款之付款方式，回饋資格以實際信用卡交易授權日判斷，持卡人須於實際授權當日切換為「秋日遊」權益方案。</li>\r\n<li>消費依據特約商店與收單機構登錄之特約商店名稱判斷。優惠通路依刷卡簽單或CUBE App消費資訊中所示商家資訊為準，非以飯店訂房名稱、發票或收據上列示之商家名稱為依據。</li>\r\n</ol>\r\n<p><span style=\"font-weight: bolder;\">國內日系購物名店</span></p>\r\n<ol class=\"ps-[29px] list-decimal my-4\">\r\n<li>限交易地點為臺灣，不包含其餘海外地區之品牌／通路消費。</li>\r\n<li>UNIQLO網路商店、GU台灣網路商店、UNITED ARROWS LTD.官方購物網站：回饋加碼僅適用品牌臺灣官方網路商店並且使用CUBE信用卡輸入卡號刷卡交易。</li>\r\n<li>消費依據特約商店與收單機構登錄之特約商店名稱判斷，不含店中櫃，如：無印良品｜UNIQLO｜GU｜Gap｜H&amp;M｜ZARA｜lululemon...等百貨公司櫃位。優惠通路依刷卡簽單或CUBE App消費資訊中所示商家資訊為準，非以發票上列示之商家名稱為依據。</li>\r\n</ol>\r\n<p><b>國內日系美食饗宴</b></p>\r\n<ol class=\"ps-[29px] list-decimal my-4\">\r\n<li>限交易地點為臺灣之指定餐飲消費，不包含其餘海外地區之品牌／通路消費。</li>\r\n<li>若餐廳有基本最低消費限制，請依餐廳規定為準，若有未盡事項以餐廳說明為準。</li>\r\n<li>消費依據特約商店與收單機構登錄之特約商店名稱判斷，其他指定餐飲消費回饋範圍不包含百貨商場內(如百貨公司、家樂福、車站商場、機場美食街)設立之餐廳、inline訂位之刷卡消費、錢都日式涮涮鍋App外帶點餐。</li>\r\n<li>優惠通路依刷卡簽單或CUBE App消費資訊中所示商家資訊為準，非以發票上列示之商家名稱為依據。</li>\r\n</ol>\r\n<p>&nbsp;</p>\r\n<p>&nbsp;</p>\r\n",
-              "topSpace": 0,
-              ":type": "cub-aem-cs/components/cub-content/cub-cubelisttitle/v1/cub-cubelisttitle",
-              ":items": {
-               "cub_cubelist_6160234": {
-                "categoryName": "日本必逛＋遊日必備之指定消費 3.5%",
-                "iconFileReference": "/content/dam/cub-aem-cs/Image/Personal/product/credit-card/cube-list/map.svg",
-                "iconAltValueFromDAM": "false",
-                "noticeType": "default",
-                "contentTrees": [
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.本活動限使用實體信用卡過卡或感應式刷卡(含使用該卡加入Apple Pay、Samsung Pay、Google Pay、Garmin Pay消費，且須為面對面交易，儲值不列入計算)，且商店請款時，商店之國碼需為日本。</p>\r\n<p>2.日本實體消費之消費金額以各信用卡國際組織於匯率換算後入帳至持卡人帳單上之新臺幣為準，消費金額之計算以實際授權金額計算，凡特約商店所在地登記為國外者或交易(含辦理退款)之貨幣非為新臺幣者，交易須收取國外交易手續費，相關費用依信用卡約定條款第十六條國外交易授權結匯辦理，請參閱本行信用卡約定條款約定。</p>\r\n<p>3.回饋排除項目：醫療事業(包括但不限於就醫、醫學美容)、賭博、飛機/郵輪上之消費、未經主管機關核准之境外投資交易平台(包括但不限於eToro)、其他經本行公告排除之項目。</p>\r\n<p>4.日本實體消費之各通路免稅資格、適用門檻、適用品項、辦理方式及其他相關規定，悉依日本政府最新免稅制度及各商店實際辦理規定為準；如日本免稅制度有所調整，依調整後之規定辦理。</p>\r\n",
-                    "itemText": "日本實體消費",
-                    "itemType": "small"
-                   },
-                   "item1": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.回饋適用日本愛電王實體門市且特約商店與收單機構登錄之特約商店名為「EDION」之實體消費，實際適用店家及回饋資格依本行系統認列之指定特店名稱與請款資料為準。</p>\r\n<p>2.不適用通路包含但不限於官方線上交易、機場免稅店餐飲、EDION 蔦屋家電、日本國內通訊服務EDION NET，恕不適用本活動回饋。</p>\r\n",
-                    "itemText": "愛電王實體門市",
-                    "itemType": "small"
-                   },
-                   "item2": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.回饋適用日本大丸百貨福岡天神店實體門市且特約商店與收單機構登錄之特約商店名為「DAIMARU FUKUOKA TENJIN」或「HAKATA DAIMARU」之實體消費，實際適用店家及回饋資格依本行系統認列之指定特店名稱與請款資料為準。</p>\r\n<p>2.不適用通路包含但不限於官方線上交易、店中櫃，恕不適用本活動回饋。 如大丸百貨之MUJIRUSHIRYOHIN(無印良品)為百貨公司店中櫃，簽單上之特店名稱為MUJIRUSHIRYOHI，故不符合本活動回饋資格。</p>\r\n",
-                    "itemText": "大丸百貨福岡天神店",
-                    "itemType": "small"
-                   },
-                   "item3": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.回饋適用日本MITSUI OUTLET PARK實體商場且特約商店與收單機構登錄之特約商店名為「MITSUI OUTLET」或「MITSUI OUTLET PARK實體商場」之實體消費，實際適用店家及回饋資格依本行系統認列之指定特店名稱與請款資料為準。</p>\r\n<p>2.不適用通路包含但不限於官方線上交易、店中櫃，恕不適用本活動回饋。 如MITSUI OUTLET PARK實體商場 之 Seijo Ishii (成城石井超市) 為百貨公司店中櫃，簽單上之特店名稱為SEIJYOISHII，故不符合本活動回饋資格。</p>\r\n",
-                    "itemText": "MITSUI OUTLET PARK實體商場",
-                    "itemType": "small"
-                   },
-                   "item4": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.回饋適用日本台場DiverCity Tokyo Plaza且特約商店與收單機構登錄之特約商店名為「 Diver City」之實體消費，實際適用店家及回饋資格依本行系統認列之指定特店名稱與請款資料為準。</p>\r\n<p>2.不適用通路包含但不限於官方線上交易、店中櫃，恕不適用本活動回饋。</p>\r\n",
-                    "itemText": "台場DiverCity Tokyo Plaza",
-                    "itemType": "small"
-                   },
-                   "item5": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.回饋適用日本BicCamera 集團（包含 BicCamera、Kojima、BicCamera Select、Air BicCamera、BIC酒販）之實體消費，實際適用店家及回饋資格依本行系統認列之指定特店名稱與請款資料為準。</p>\r\n<p>2.不適用通路包含但不限於官方線上交易、期間限定快閃店及其他非實體門市交易，恕不適用本活動回饋。</p>\r\n",
-                    "itemText": "BicCamera集團實體門市",
-                    "itemType": "small"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>限以「Apple 錢包」加入Suica、PASMO、ICOCA交通卡進行綁定CUBE信用卡儲值。</p>\r\n",
-                    "itemText": "Apple錢包指定交通卡(Suica 、PASMO、ICOCA)",
-                    "itemType": "small"
-                   },
-                   "item1": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>回饋適用於GO Taxi App(日本叫車App)應用程式且需綁定CUBE信用卡消費，特約商店與收單機構登錄之特約商店名為含「GO TAXI」、「GO App」之線上交易；實際適用店家及回饋資格依本行系統認列之指定特店名稱與請款資料為準。</p>\r\n",
-                    "itemText": "GO Taxi App(預約叫車平台)",
-                    "itemType": "small"
-                   }
-                  }
-                 }
-                ],
-                ":type": "cub-aem-cs/components/cub-content/cub-cubelist/v1/cub-cubelist"
-               },
-               "cub_cubelist_1315495_1263175720": {
-                "categoryName": "日本四大機場指定免稅店 4%",
-                "iconFileReference": "/content/dam/cub-aem-cs/Image/Personal/product/credit-card/cube-list/shop.svg",
-                "iconAltValueFromDAM": "true",
-                "noticeType": "default",
-                "contentTrees": [
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.回饋適用日本成田機場指定免稅店且特約商店與收單機構登錄之特約商店名稱為「NARITA AIRPORT」、「AIRPORT NARITA」、「SHINTOUKIYOU KOKU」或「NARITA KUUKOU」，包含出境管制區內之JAPAN DUTY FREE、Fa-So-La DUTY FREE、JAL DUTY FREE之實體消費，實際適用店家及回饋資格依本行系統認列之指定特店名稱與請款資料為準。</p>\r\n<p>2.不含免稅店線上預購（含實體取貨）、機場App消費、機場餐飲、便利商店、販賣機、飯店、電信、租車、交通、貴賓室、醫療救護、停車場、WIFI及其他非指定免稅店消費。</p>\r\n",
-                    "itemText": "成田機場指定免稅店 (Fa-So-La DUTY FREE、JAPAN DUTY FREE、JAL DUTYFREE)",
-                    "itemType": "small"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.回饋適用日本關西機場指定免稅店且特約商店與收單機構登錄之特約商店名為「KANSAI AIRPORT」、「KANSAI KUUKO TENANTO」、「KIX DFS」、「KIX TENANTS」、「KIX SHOPS」、「KIX CENTER」、「KIX DUTY FREE」或「KANSAI INTL AIRPORT BLDG」，包含出境管制區內之KIX DUTY FREE、TRK ARRIVAL Duty Free Shop 及 關西旅日記之實體消費，實際適用店家及回饋資格依本行系統認列之指定特店名稱與請款資料為準。</p>\r\n<p>2.不含免稅店線上預購（含實體取貨）、機場App消費、機場餐飲、便利商店、販賣機、飯店、電信、租車、交通、貴賓室、醫療救護、停車場、WIFI及其他非指定免稅店消費。</p>\r\n",
-                    "itemText": "關西機場指定免稅店 (KIX DUTY FREE、TRK ARRIVAL Duty Free Shop、關西旅日記)",
-                    "itemType": "small"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.回饋適用日本新千歲機場指定免稅店且特約商店與收單機構登錄之特約商店名為「NEW CHITOSE AIRPORT」、「NEW CHITOSE KUUKOU」或「SHIN CHITOS KUUKUO」；包含出境管制區內之New Chitose Airport Duty Free Shop 之實體消費，實際適用店家及回饋資格依本行系統認列之指定特店名稱與請款資料為準。</p>\r\n<p>2.不含免稅店線上預購（含實體取貨）、機場App消費、機場餐飲、便利商店、販賣機、飯店、電信、租車、交通、貴賓室、醫療救護、停車場、WIFI及其他非指定免稅店消費。</p>\r\n",
-                    "itemText": "新千歲機場指定免稅店(New Chitose Airport Duty Free Shop)",
-                    "itemType": "small"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.回饋適用日本福岡機場免稅店且特約商店與收單機構登錄之特約商店名為「FUKUOKA AIRPORT」或「FUKUOKA DUTYFREE」；包含出境管制區內之Fukuoka Airport Duty Free Shop之實體消費，實際適用店家及回饋資格依本行系統認列之指定特店名稱與請款資料為準。</p>\r\n<p>2.不含免稅店線上預購（含實體取貨）、機場App消費、機場餐飲、便利商店、販賣機、飯店、電信、租車、交通、貴賓室、醫療救護、停車場、WIFI及其他非指定免稅店消費。</p>\r\n<p>3.不適用4%回饋之商家如AirBicCamera、UNIQLO、7-Eleven、Itoya、KoKuMiN、Starbucks及HAKATA FOOD HALL之餐廳等實體通路，切換秋日遊刷CUBE信用卡仍適用日本實體消費3.5%回饋。</p>\r\n<p>&nbsp;</p>\r\n<p>&nbsp;</p>\r\n",
-                    "itemText": "福岡機場免稅店 (FUKUOKA AIRPORT DUTYFREE SHOP)",
-                    "itemType": "small"
-                   }
-                  }
-                 }
-                ],
-                ":type": "cub-aem-cs/components/cub-content/cub-cubelist/v1/cub-cubelist"
-               },
-               "cub_cubelist_1315495": {
-                "categoryName": " 日本IP專賣店 / 人氣愛店 / 餐廳預約平台  5%",
-                "iconFileReference": "/content/dam/cub-aem-cs/Image/Personal/product/credit-card/cube-list/icon-employee-loan-01.svg",
-                "iconAltValueFromDAM": "false",
-                "noticeType": "default",
-                "contentTrees": [
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "IP專賣店：",
-                    "itemType": "text"
-                   },
-                   "item1": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.指定門市(5家)包含：寶可夢中心大阪店（LUCUA SOUTH）、寶可夢中心京都店（SUINA室町）、寶可夢中心札幌店（大丸札幌店）、寶可夢中心澀谷店（澀谷 PARCO）、寶可夢中心東京 DX 店（日本橋高島屋 S.C.）。</p>\r\n<p>2. 並依據特約商店與收單機構登錄之特店名稱為「Pokemon Center」、「Pokemon Senta」判斷。</p>\r\n",
-                    "itemText": "寶可夢中心 5家指定門市",
-                    "itemType": "small"
-                   },
-                   "item2": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.指定門市(14家)包含：三麗鷗淺草店、上野店、紀伊國屋書店新宿本店、原宿店（竹下通商圈）、池袋店、Vivitix Sunshine City Alpa 店、大崎店（OHSAKI NEW CITY）、橫濱店（Sky Building）、京都店、心齋橋店、難波戎橋店、神戶三宮店、廣島本通店、那霸 Main Place 店（San-A Naha Main Place）。</p>\r\n<p>2.並依據特約商店與收單機構登錄之特店名稱為「SANRIO」判斷。</p>\r\n",
-                    "itemText": "SANRIO 三麗鷗 14家指定門市",
-                    "itemType": "small"
-                   },
-                   "item3": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.指定門市(6家)包含：KIDDY LAND 原宿店、新宿店、京都四條河原町店、三宮店、KIDDY LAND OMO KADO店橫濱店。</p>\r\n<p>2.並依據特約商店與收單機構登錄之特店名稱為「KIDDY LAND」判斷。</p>\r\n",
-                    "itemText": "KIDDY LAND 6家指定門市",
-                    "itemType": "small"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "人氣愛店：",
-                    "itemType": "text"
-                   },
-                   "item1": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.回饋適用日本UNIQLO實體門市及特約商店與收單機構登錄之特約商店名為「UNIQLO」之實體消費；實際適用店家及回饋資格依本系統行認列之指定特店名稱與請資料。</p>\r\n<p>2.不含百貨及商場門市、UNIQLO Online Store、儲值禮品卡、期間限定快閃店及其他非實體門市交易。</p>\r\n",
-                    "itemText": "UNIQLO實體門市",
-                    "itemType": "small"
-                   },
-                   "item2": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1. 回饋適用日本 Alpen GROUP實體門市（ Alpen、SPORTS DEPO、GOLF5）且特約商店與收單機構登錄之特約商店名為「ALPEN GROUP」之實體消費；實際適用店家及回饋資格依本行系統認列之指定特店名稱與請款資料為準。</p>\r\n<p>2.不含百貨及商場門市、店中櫃、官方線上購物、期間限定快閃店及其他非實體門市交易。</p>\r\n",
-                    "itemText": "Alpen GROUP實體門市",
-                    "itemType": "small"
-                   },
-                   "item3": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1. 回饋適用日本 ABC-MART實體門市（ ABC-MART、ABC-MART GRAND STAGE、ABC-MART SPORTS）且特約商店與收單機構登錄之特約商店名為「 ABC-MART 」之實體消費；實際適用店家及回饋資格依本行系統認列之指定特店名稱與請款資料為準。</p>\r\n<p>2.不含百貨及商場門市、店中櫃、官方線上購物、期間限定快閃店及其他非實體門市交易。</p>\r\n",
-                    "itemText": "ABC-MART實體門市",
-                    "itemType": "small"
-                   },
-                   "item4": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<div>1.回饋適用日本 Loft實體門市（ 含COSME LOFT ）且特約商店與收單機構登錄之特約商店名為「Loft」之實體消費；實際適用店家及回饋資格依本行系統認列之指定特店名稱與請款資料為準。<p>2.回饋不含百貨及商場門市、店中櫃、官方線上購物（LOFT NETSTORE）、期間限定快閃店及其他非實體門市交易。</p>\r\n</div>\r\n",
-                    "itemText": "Loft實體門市",
-                    "itemType": "small"
-                   },
-                   "item5": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<div>1.指定門市(15家)包含：</div>\r\n<p>(1)沖繩 3COINS+plus 那霸 Main Place 店<br>\r\n(2)東京 3COINS+plus 西武新宿 PePe 店<br>\r\n(3)北海道 3COINS 札幌地下街 Pole Town 店<br>\r\n(4)大阪 3COINS LINKS UMEDA 店<br>\r\n(5)東京 3COINS OOOPS! 上野 Echika fit 店<br>\r\n(6)東京 3COINS 八重洲地下街店<br>\r\n(7)京都 3COINS 京都寺町店<br>\r\n(8)北海道 3COINS OOOPS! 札幌地下街 Aurora Town 店<br>\r\n(9)兵庫 3COINS 神戶店<br>\r\n(10)東京 3COINS 原宿本店<br>\r\n(11)東京 3COINS 下北澤店<br>\r\n(12)兵庫 3COINS 神戶 Sanchika 店<br>\r\n(13)東京 3COINS 飯田橋 Metropia 店<br>\r\n(14)東京 3COINS 東急 Plaza 蒲田店<br>\r\n(15)北海道 3COINS+plus 新札幌 Sunpiazza 店</p>\r\n<p>&nbsp;</p>\r\n<p>2.並依據特約商店與收單機構登錄之特約商店名為「3COINS」之實體消費。</p>\r\n<p>&nbsp;</p>\r\n",
-                    "itemText": "3COINS 15家指定門市",
-                    "itemType": "small"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "餐廳預約平台：",
-                    "itemType": "text"
-                   },
-                   "item1": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.回饋適用於透過日本Tabelog平台預訂餐廳並於預訂時完成平台線上付款之交易（如平台系統使用費等），且特約商店與收單機構登錄之特約商店名為「Tabelog」之線上交易；實際適用店家及回饋資格依本行系統認列之指定特店名稱與請款資料為準。</p>\r\n<p>2.不適用通路包含但不限於僅完成訂位未付款、現場支付餐費、取消訂位退刷、餐廳自行收款且未經Tabelog平台完成之交易，恕不適用本活動回饋。餐費是否需預付及實際付款方式依各餐廳及平台規定為準。</p>\r\n",
-                    "itemText": "Tabelog",
-                    "itemType": "small"
-                   },
-                   "item2": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.回饋適用於透過日本TableCheck平台預訂餐廳並由平台實際扣款之交易（如訂位相關費用、線上預付等），且特約商店與收單機構登錄之特約商店名為「 TableCheck 」之線上交易；實際適用店家及回饋資格依本行系統認列之指定特店名稱與請款資料為準。</p>\r\n<p>2.不適用通路包含但不限於僅完成訂位未付款、現場支付餐費、取消訂位退刷、餐廳自行收款且未經TableCheck平台完成之交易，恕不適用本活動回饋。餐費是否需預付及實際付款方式依各餐廳及平台規定為準。</p>\r\n",
-                    "itemText": "TableCheck",
-                    "itemType": "small"
-                   },
-                   "item3": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.回饋適用於透過日本OMAKASE平台預訂餐廳並由平台實際扣款之交易（如訂位手續費、事前支付款項等），且特約商店與收單機構登錄之特約商店名為「 OMAKASE 」之線上交易；實際適用店家及回饋資格依本行系統認列之指定特店名稱與請款資料為準。</p>\r\n<p>2.不適用通路包含但不限於僅完成訂位未付款、現場支付餐費、取消訂位退刷、餐廳自行收款且未經OMAKASE平台完成之交易，恕不適用本活動回饋。餐費是否需預付及實際付款方式依各餐廳及平台規定為準。</p>\r\n",
-                    "itemText": "OMAKASE",
-                    "itemType": "small"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "description": "<p>1.上述商店限定地點為日本之實體門市，不包含百貨及商場門市、店中櫃、非常態之期間限定快閃店、禮品卡購買或儲值、第三方支付平台及及線上購物消費及線上預訂商品現場取貨等經本行公告排除之項目。</p>\r\n<p>2.餐廳預約平台回饋僅適用訂位餐廳並於平台實際付款之交易(如平台系統使用費、訂位相關線上預付扣等)；餐費是否需預付及實際支付方式依各餐廳及平台規定。回饋不包含僅完成依訂位未付款、現場支付餐費、取消訂位退餐廳、自行收款及所有餐廳預訂平台完成交易之及其他非指定金額。</p>\r\n<p>3.優惠通路請依刷卡簽單或 CUBE App 消費資訊中所示商家資訊為準，非以餐廳名稱含依據。</p>\r\n<p>&nbsp;</p>\r\n"
-                 }
-                ],
-                ":type": "cub-aem-cs/components/cub-content/cub-cubelist/v1/cub-cubelist"
-               },
-               "cub_cubelist_1728141_510155689": {
-                "categoryName": "海外旅遊規劃 ( 機票、訂房、行程) 3~5%",
-                "iconFileReference": "/content/dam/cub-aem-cs/Image/Personal/product/credit-card/cube-list/oversea-airplane.svg",
-                "iconAltValueFromDAM": "true",
-                "noticeType": "default",
-                "noticeTitle": "使用提醒",
-                "noticeContent": "<p>使用提醒</p>\r\n<p>1. 當您訂購旅遊商品 (如國內外訂房、旅行社預訂飯店及行程)時，飯店可能會進行信用卡預授權(依商戶的請求先佔用信用卡中一部分額度，以確認您的卡片是有效的且有足夠的額度來支付預訂費)，或使用先預訂後付/延後付款/到店付款等支付方式，此時飯店還不會進行實際信用卡扣款交易，請務必留意需於飯店實際扣款當日切換為【日本賞權益】，若實際付款當日未切換為【日本賞】權益，將導致該筆消費不適用趣旅行回饋方案，恕無法再以任何形式要求追溯或提供該筆刷卡金額之小樹點(信用卡)回饋。</p>\r\n<p>2.訂房平台若選擇到店付款，可能會以「飯店、住宿」認列進行信用卡扣款交易，非「訂房平台」，則消費會不適用「日本賞」權益。消費回饋依據特約商店與收單機構登錄之特約商店名稱判斷，商店名稱依刷卡簽單或CUBE App消費資訊中所示商家資訊為準，非以發票上列示之商家名稱為依據。</p>\r\n",
-                "contentTrees": [
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "5%",
-                    "itemType": "text"
-                   },
-                   "item1": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.Klook指定日本商品係指於Klook平台之日本境內旅遊商品，適用商品包含但不限於：人氣玩樂、住宿、交通及WiFi &amp; SIM卡等。<br>\r\n2.Klook指定日本商品5%回饋，限於Klook結帳時直接輸入CUBE信用卡號之消費且幣別以新臺幣結帳之消費，不適用於Apple Pay、Google Pay、Samsung Pay、第三方支付及綁定其他型態支付工具之交易（如：LINE Pay、街口支付、全支付等）及非新臺幣之幣別交易。</p>\r\n",
-                    "itemText": "Klook 指定日本商品",
-                    "itemType": "small"
-                   },
-                   "item2": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.需透過<a class=\"text-cathay-green cursor-pointer underline hover:text-cathay-greenDark\" href=\"https://tw.hotels.com/cubecard\">專屬網頁</a>預訂，且不得與其他信用卡現折優惠併用。</p>\r\n<p>2.回饋不包含租車、票券、行程類，並刷全額房費方能適用，且不適用於直接進入 Hotels.com 官網或 Hotels.com App 之訂房交易。</p>\r\n",
-                    "itemText": "Hotels.com 專屬網頁訂房",
-                    "itemType": "small"
-                   },
-                   "item3": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.需透過<a class=\"text-cathay-green cursor-pointer underline hover:text-cathay-greenDark\" href=\"https://www.expedia.com.tw/cubecard\">專屬網頁</a>預訂，且不得與其他信用卡現折優惠併用。</p>\r\n<p>2.回饋不包含機票、套裝行程機加酒、租車、票券、行程類，並刷全額房費方能適用，且不適用於直接進入 Expedia 官網或 Expedia App 之訂房交易。</p>\r\n",
-                    "itemText": "Expedia 專屬網頁訂房",
-                    "itemType": "small"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "3.5%",
-                    "itemType": "text"
-                   },
-                   "item1": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "國泰航空",
-                    "itemType": "text"
-                   },
-                   "item2": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "台灣虎航",
-                    "itemType": "text"
-                   },
-                   "item3": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "Agoda",
-                    "itemType": "text"
-                   },
-                   "item4": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "KKday",
-                    "itemType": "text"
-                   },
-                   "item5": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": " ezTravel易遊網",
-                    "itemType": "text"
-                   },
-                   "item6": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "可樂旅遊",
-                    "itemType": "text"
-                   },
-                   "item7": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "東南旅遊",
-                    "itemType": "text"
-                   },
-                   "item8": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "Club Med",
-                    "itemType": "text"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "3%",
-                    "itemType": "text"
-                   },
-                   "item1": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "Trip.com",
-                    "itemType": "text"
-                   },
-                   "item2": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "Klook",
-                    "itemType": "text"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "description": "<p>1.當您訂購旅遊商品(如國內外訂房、旅行社預訂飯店及行程)時，若採先訂後付或到店付款等支付方式，飯店可能會進行信用卡預授權，此時飯店還不會進行實際信用卡扣款交易，請務必留意需於飯店實際扣款當日切換為「秋日遊」權益方案，若實際扣款當日未切換為「秋日遊」權益，將導致該筆消費不適用「秋日遊」回饋方案，恕無法再以任何形式要求追溯或提供該筆刷卡金額之小樹點(信用卡)回饋。</p>\r\n<p>2.訂房平台若選擇到店付款，可能會以「飯店、住宿」認列進行信用卡扣款交易，消費會不適用「秋日遊」權益。消費回饋依據特約商店與收單機構登入之特約商店名稱判斷，優惠通路依刷卡簽單或CUBE App消費資訊中所示商家資訊為準，非以發票上列示之商家名稱為依據。</p>\r\n<p>3.國泰航空、台灣虎航回饋僅包含「臨櫃、官網、App購票」，不包含「機上免稅商品」、「機場商店」、「貴賓室」、「哩程數」、「套裝行程」、「以哩程數全數或部份兌換機票之附加費用(包含但不限於升等/行李/稅/費用或其他)」等非購買機票之消費。</p>\r\n"
-                 }
-                ],
-                "noticeLinkTitle": "使用提醒",
-                ":type": "cub-aem-cs/components/cub-content/cub-cubelist/v1/cub-cubelist"
-               },
-               "cub_cubelist_1728141_928494793": {
-                "categoryName": "國內日系質感飯店 5%",
-                "iconFileReference": "/content/dam/cub-aem-cs/Image/Personal/product/credit-card/cube-list/luggage.svg",
-                "iconAltValueFromDAM": "true",
-                "noticeType": "default",
-                "contentTrees": [
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>回饋適用包含「JR東日本大飯店台北」之實體飯店住宿及館內消費。透過訂房平台、旅行社或其他第三方完成付款之交易，若非以指定活動飯店名稱請付款，恕不適用本活動回饋。</p>\r\n",
-                    "itemText": "JR東日本大飯店 台北",
-                    "itemType": "small"
-                   },
-                   "item1": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>回饋僅適用「礁溪寒沐酒店MU JIAOXI HOTEL」實體飯店住宿及館內消費(回饋不含餐飲消費)。透過訂房平台、旅行社或其他第三方通路完成付款之交易，若非以活動指定飯店名稱請款，恕不適用本活動回饋。</p>\r\n",
-                    "itemText": "礁溪寒沐酒店(住宿)",
-                    "itemType": "small"
-                   },
-                   "item2": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>回饋適用包含「索拉利亞西鐵飯店台北西門」之實體飯店住宿及館內消費。透過訂房平台、旅行社或其他第三方完成付款之交易，若非以活動指定飯店名稱請付款，恕不適用本活動回饋。</p>\r\n",
-                    "itemText": "索拉利亞西鐵飯店台北西門",
-                    "itemType": "small"
-                   },
-                   "item3": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>回饋適用於「台北大倉久和大飯店」之實體飯店住宿及館內消費(含訂房訂金)；不包含宴會廳消費、禮品採購、官網線上購物、inline活動客座訂金，以及透過第三方訂房平台、旅行社或其他第三方完成付款之交易。若交易非以本活動指定飯店名稱請款，恕不適用本活動回饋。</p>\r\n",
-                    "itemText": "台北大倉久和大飯店",
-                    "itemType": "small"
-                   },
-                   "item4": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>回饋適用包括「北投日勝生加賀屋國際溫泉飯店」實體飯店住宿及館內消費。透過訂房平台、旅行社或其他第三方完成付款之交易，若非以活動指定飯店名稱請款，恕不適用本活動回饋。</p>\r\n",
-                    "itemText": "日勝生加賀屋國際溫泉飯店",
-                    "itemType": "small"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "description": "<p>1.限交易地點為臺灣之上述指定飯店消費，不包含同品牌於其他國家或地區之飯店、餐廳或其他通路消費。</p>\r\n<p>2.透過訂房平台、旅行社或其他第三方通路完成付款之交易，若非以活動指定飯店名稱請款，恕不適用本活動回饋。</p>\r\n<p>3.住宿請依飯店實際訂房情況為準，恕不保證訂房。如採先訂後付款、到店付款或其他非訂房即可完成扣款之付款方式，回饋資格以實際信用卡交易授權日為準，持卡人須於實際授權當日切換為「秋日遊」權益方案。</p>\r\n<p>4.消費依據特約商店與收單機構登錄之特約商店名稱判斷。優惠通路依刷卡簽單或CUBE App消費資訊中所示商家資訊為準，非以飯店訂房名稱、發票或收據上列示之商家名稱為依據。</p>\r\n"
-                 }
-                ],
-                ":type": "cub-aem-cs/components/cub-content/cub-cubelist/v1/cub-cubelist"
-               },
-               "cub_cubelist_1728141_953230018": {
-                "categoryName": "國內日系購物名店 3~8%",
-                "iconFileReference": "/content/dam/cub-aem-cs/Image/Personal/product/credit-card/cube-list/supermarket.svg",
-                "iconAltValueFromDAM": "false",
-                "noticeType": "default",
-                "noticeTitle": "使用提醒",
-                "noticeContent": "<p>限交易地點為臺灣，不包含其餘海外地區之品牌 / 通路消費。</p>\r\n<p>不適用設立於百貨、飯店及商場內等店中櫃。</p>\r\n",
-                "contentTrees": [
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "8%",
-                    "itemType": "text"
-                   },
-                   "item1": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "HANDS 台隆手創館 南港Lalaport店",
-                    "itemType": "text"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "5%",
-                    "itemType": "text"
-                   },
-                   "item1": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "明曜百貨",
-                    "itemType": "text"
-                   },
-                   "item2": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>含DON DON DONKI台北西門店、忠孝新生店、CITYLINK南港店、桃園統領店、台中TIGER CITY店與高雄大立店等6家實體門市。</p>\r\n",
-                    "itemText": "台灣DON DON DONKI 唐吉訶德",
-                    "itemType": "small"
-                   },
-                   "item3": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>回饋適用於Xpark館內人工結帳櫃台刷卡，不包含其他線上交易。</p>\r\n",
-                    "itemText": "Xpark水生公園",
-                    "itemType": "small"
-                   },
-                   "item4": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>回饋加碼僅適用品牌臺灣官方網路商店並且使用CUBE信用卡輸入卡號刷卡交易。</p>\r\n",
-                    "itemText": "UNITED ARROWS LTD.官方購物網站",
-                    "itemType": "small"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "3.5%",
-                    "itemType": "text"
-                   },
-                   "item1": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "遠東SOGO (含Garden City大巨蛋)",
-                    "itemType": "text"
-                   },
-                   "item2": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>回饋適用於「日藥本舖」指定門市之消費，惟部分設於百貨商場之門市，恕不適用本活動回饋。線上購物、外送平台、第三方支付平台及其他非日藥本舖指定門市直接請款之交易亦不適用。</p>\r\n",
-                    "itemText": "日藥本舖指定門市",
-                    "itemType": "small"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "3%",
-                    "itemType": "text"
-                   },
-                   "item1": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.權益適用於【台灣指定直營門市】與【<a class=\"text-cathay-green cursor-pointer underline hover:text-cathay-greenDark\" href=\"https://www.uniqlo.com/tw/zh_TW/\">官方網路商店</a>】，不適用百貨商場門市。</p>\r\n<p>2.直營門市列表詳見<a class=\"text-cathay-green cursor-pointer underline hover:text-cathay-greenDark\" href=\"https://www.uniqlo.com/tw/public/uqtw/feature-collection/credit-cards/index.html\">UNIQLO官網【信用卡優惠適用店鋪-直營門市】</a>公告僅適用於指定直營店與官方網路商店，百貨商場門市不適用。</p>\r\n<p>3.回饋加碼僅適用品牌臺灣官方網路商店並且使用CUBE信用卡輸入卡號刷卡交易。</p>\r\n<p>&nbsp;</p>\r\n",
-                    "itemText": "UNIQLO網路商店/直營店",
-                    "itemType": "small"
-                   },
-                   "item2": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>1.權益適用於【<a href=\"https://www.gu-global.com/tw/zh_TW/\">官方網路商店</a>】。</p>\r\n<p>2.回饋加碼僅適用品牌臺灣官方網路商店並且使用CUBE信用卡輸入卡號刷卡交易。</p>\r\n",
-                    "itemText": "GU台灣網路商店",
-                    "itemType": "small"
-                   },
-                   "item3": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "MITSUI OUTLET PARK(林口、台中港、台南)",
-                    "itemType": "text"
-                   },
-                   "item4": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "Mitsui Shopping Park LaLaport(南港、台中)",
-                    "itemType": "text"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "description": "<p>1.上述通路消費之交易地點僅限台灣，不包含其他海外地區的品牌/通路消費，且部份品牌回饋不適用設立於百貨、飯店、車站及商場內等門市。</p>\r\n<p>2.國內百貨回饋資格係以刷卡簽單上之特店名稱認定，不包含店中櫃，如：無印良品｜UNIQLO｜GU｜Gap｜H&amp;M｜ZARA｜lululemon...等。請依刷卡簽單或CUBE App消費資訊中查看，非以發票上列示之商家名稱為依據。<br>\r\n例如：SOGO內之全家便利超商為百貨公司店中櫃，簽單上之特店名稱為：Family Mart，故不符合【秋日遊】指定消費回饋。</p>\r\n<p>3.UNIQLO網路商店、GU台灣網路商店、UNITED ARROWS LTD.官方購物網站：回饋加碼僅適用品牌台灣官方網路商店並使用CUBE信用卡輸入卡號刷卡交易。</p>\r\n<p>&nbsp;</p>\r\n"
-                 }
-                ],
-                "noticeLinkTitle": "使用提醒",
-                ":type": "cub-aem-cs/components/cub-content/cub-cubelist/v1/cub-cubelist"
-               },
-               "cub_cubelist_1728141_610126650": {
-                "categoryName": "國內日系美食饗宴 3.5~8%",
-                "iconFileReference": "/content/dam/cub-aem-cs/Image/Personal/product/credit-card/cube-list/food.svg",
-                "iconAltValueFromDAM": "false",
-                "noticeType": "default",
-                "noticeTitle": "使用提醒",
-                "noticeContent": "<p>1. 限地點為臺灣之指定餐飲消費，不包含其餘海外地區之品牌／通路消費。</p>\r\n<p>2.不適用設立於百貨、飯店及商場內等實體門市。</p>\r\n",
-                "contentTrees": [
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "8%",
-                    "itemType": "text"
-                   },
-                   "item1": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>回饋適用指定門市：</p>\r\n<p>&nbsp;橘色一館：台北市大安路一段135號B1</p>\r\n<p>-橘色二館：台北市仁愛路四段29-2號</p>\r\n<p>-台中館：台中市西屯區市政路581-8號</p>\r\n",
-                    "itemText": "橘色涮涮屋 (一館|二館|台中館)",
-                    "itemType": "small"
-                   },
-                   "item2": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>本活動僅限回饋街邊店，不適用百貨商場門市。</p>\r\n<p>&nbsp;</p>\r\n",
-                    "itemText": "Extension 1 by橘色",
-                    "itemType": "small"
-                   },
-                   "item3": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>回饋僅適用於雞湯桑台北港墘店、雞湯桑台北中山店、雞湯桑台北南京一店、雞湯桑台北行天宮店、雞湯桑台北市政府店。</p>\r\n<p>&nbsp;</p>\r\n",
-                    "itemText": "雞湯桑指定門市",
-                    "itemType": "small"
-                   },
-                   "item4": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>活動回饋僅限豊漁集團指定<a class=\"text-cathay-green cursor-pointer underline hover:text-cathay-greenDark\" href=\"https://asasumi.chu-yu.com.tw/\">官網訂位</a>與指定實體門市。</p>\r\n<p>門市地址：臺北市松山區三民里富錦街448號1樓</p>\r\n",
-                    "itemText": "朝炭 (含官網訂位)",
-                    "itemType": "small"
-                   },
-                   "item5": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>活動回饋僅限豊漁集團指定<a class=\"text-cathay-green cursor-pointer underline hover:text-cathay-greenDark\" href=\"https://www.chu-yu.com.tw/\">官網訂位</a>與指定實體門市(泰順店)。</p>\r\n<p>泰順店：台北市大安區泰順街 2-2 號</p>\r\n",
-                    "itemText": "初魚鮨 (限官網訂位與指定門市)",
-                    "itemType": "small"
-                   },
-                   "item6": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>活動回饋僅限豊漁集團指定<a class=\"text-cathay-green cursor-pointer underline hover:text-cathay-greenDark\" href=\"https://www.chu-yu.com.tw/\">官網訂位</a>與指定實體門市(泰順店、大直店)。</p>\r\n<p>泰順店：台北市大安區泰順街 42 號<br>\r\n大直店：台北市中山區明水路657號1樓</p>\r\n",
-                    "itemText": "初魚 鉄板料亭 (限官網訂位與指定門市)",
-                    "itemType": "small"
-                   },
-                   "item7": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>活動回饋僅限豊漁集團指定<a class=\"text-cathay-green cursor-pointer underline hover:text-cathay-greenDark\" href=\"https://saku.chu-yu.com.tw/\">官網訂位</a>。</p>\r\n",
-                    "itemText": "作  天麩羅．割烹 (限官網訂位)",
-                    "itemType": "small"
-                   },
-                   "item8": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>適用門市：臺北市大安區建安里敦化南路一段161巷72號</p>\r\n",
-                    "itemText": "濟安鮨日本料理",
-                    "itemType": "small"
-                   },
-                   "item9": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "侍燒肉",
-                    "itemType": "text"
-                   },
-                   "item10": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>透</p>\r\n",
-                    "itemText": "梵燒肉",
-                    "itemType": "text"
-                   },
-                   "item11": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "元一天婦羅",
-                    "itemType": "text"
-                   },
-                   "item12": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "鳥苑",
-                    "itemType": "text"
-                   },
-                   "item13": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "燒鳥すみか",
-                    "itemType": "text"
-                   },
-                   "item14": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "山崎",
-                    "itemType": "text"
-                   },
-                   "item15": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>不含試營運期間消費，實際開幕時間依店家公告為準。</p>\r\n",
-                    "itemText": "成蔵",
-                    "itemType": "small"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "5%",
-                    "itemType": "text"
-                   },
-                   "item1": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>不適用設立於百貨、商場(含車站商場、機場美食街、國道服務區美食街)等實體門市。</p>\r\n",
-                    "itemText": "爭鮮迴轉壽司",
-                    "itemType": "text"
-                   },
-                   "item2": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "爭鮮PLUS",
-                    "itemType": "text"
-                   },
-                   "item3": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "錢都日式涮涮鍋",
-                    "itemType": "text"
-                   },
-                   "item4": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "客美多咖啡",
-                    "itemType": "text"
-                   },
-                   "item5": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "すき家 SUKIYA",
-                    "itemType": "text"
-                   },
-                   "item6": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemContent": "<p>回饋不含於 PK 雙饗 App 購買「PK隨饗券」及「禮物卡」之消費。</p>\r\n",
-                    "itemText": "必勝客",
-                    "itemType": "small"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "contentTrees": {
-                   "jcr:primaryType": "nt:unstructured",
-                   "item0": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "3.5%",
-                    "itemType": "text"
-                   },
-                   "item1": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "摩斯漢堡(APP+實體店)",
-                    "itemType": "text"
-                   },
-                   "item2": {
-                    "jcr:primaryType": "nt:unstructured",
-                    "itemText": "台灣壽司郎",
-                    "itemType": "text"
-                   }
-                  }
-                 },
-                 {
-                  "jcr:primaryType": "nt:unstructured",
-                  "description": "<p>1.僅限地點為台灣之指定餐飲消費，不包含其他海外地區之品牌/通路消費。</p>\r\n<p>2.回饋不適用設置於百貨、商場（含車站商場、美食街、國道服務區美食街）等實體門市。</p>\r\n<p>3.透過inline訂位或外帶之刷卡消費(含訂金/餐費等)不適用本活動回饋，且於inline上付款的費用不可至現場退換刷。</p>\r\n"
-                 }
-                ],
-                "noticeLinkTitle": "使用提醒",
-                ":type": "cub-aem-cs/components/cub-content/cub-cubelist/v1/cub-cubelist"
-               }
-              },
-              ":itemsOrder": [
-               "cub_cubelist_6160234",
-               "cub_cubelist_1315495_1263175720",
-               "cub_cubelist_1315495",
-               "cub_cubelist_1728141_510155689",
-               "cub_cubelist_1728141_928494793",
-               "cub_cubelist_1728141_953230018",
-               "cub_cubelist_1728141_610126650"
-              ]
-             }
-            },
-            ":itemsOrder": [
-             "cub_cubelisttitle_co"
-            ],
-            ":type": "cub-aem-cs/components/container"
-           },
-           "cq:metadata": {
-            ":type": "nt:unstructured",
-            "min-cols": "1",
-            "max-cols": "1"
-           }
-          },
-          "classNames": "aem-xf",
-          ":itemsOrder": [
-           "root",
-           "cq:metadata"
-          ]
-         },
-         ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
-        },
         "cub_experiencefragme": {
          "experienceFragment": {
           "id": "experiencefragment-178e31561b",
@@ -4432,11 +3664,11 @@
             "max-cols": "1"
            }
           },
-          "classNames": "aem-xf",
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -4542,11 +3774,11 @@
             "max-cols": "1"
            }
           },
-          "classNames": "aem-xf",
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -4778,11 +4010,11 @@
             "max-cols": "1"
            }
           },
-          "classNames": "aem-xf",
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -5163,11 +4395,11 @@
             "max-cols": "1"
            }
           },
-          "classNames": "aem-xf",
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -5646,11 +4878,11 @@
             "max-cols": "1"
            }
           },
-          "classNames": "aem-xf",
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -5878,11 +5110,11 @@
             "max-cols": "1"
            }
           },
-          "classNames": "aem-xf",
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -5975,11 +5207,11 @@
             "max-cols": "1"
            }
           },
-          "classNames": "aem-xf",
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -6744,11 +5976,11 @@
             "max-cols": "1"
            }
           },
-          "classNames": "aem-xf",
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -7298,11 +6530,11 @@
             "max-cols": "1"
            }
           },
-          "classNames": "aem-xf",
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -7926,11 +7158,11 @@
             "max-cols": "1"
            }
           },
-          "classNames": "aem-xf",
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -7943,7 +7175,6 @@
         }
        },
        ":itemsOrder": [
-        "cub_experiencefragme_227985757",
         "cub_experiencefragme",
         "cub_experiencefragme_1955560120",
         "cub_experiencefragme_353283357",
@@ -8001,11 +7232,11 @@
         ":type": "nt:unstructured"
        }
       },
-      "classNames": "aem-xf",
       ":itemsOrder": [
        "root",
        "cq:metadata"
-      ]
+      ],
+      "classNames": "aem-xf"
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -8169,10 +7400,10 @@
         ":type": "cub-aem-cs/components/container"
        }
       },
-      "classNames": "aem-xf",
       ":itemsOrder": [
        "root"
-      ]
+      ],
+      "classNames": "aem-xf"
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -8198,13 +7429,12 @@
       ],
       "jcr:created": 1749793429194,
       "pwaDisplay": "standalone",
-      "cq:lastModified": 1795168522100,
+      "cq:lastModified": 1796087257753,
       "theme": "cube",
       "pwaCachestrategy": "staleWhileRevalidate",
       "jcr:baseVersion": "6a62a7dc-39e1-4241-b674-0d104b7bf33e",
       "jcr:isCheckedOut": true,
       "jcr:uuid": "b4188665-e2a6-49b4-b071-0966e8d1d3f1",
-      "scheduledate": 1795503600000,
       "sling:resourceType": "cub-aem-cs/components/structures/cub-page/v1/cub-page",
       "initiatorId": "88002",
       "hideInSiteMap": "false"
