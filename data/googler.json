@@ -1,9 +1,10 @@
 {
  "title": "Googler專屬薪轉優惠",
- "brandSlug": "",
  "lastModifiedDate": 1786524228598,
+ "designPath": "/libs/settings/wcm/designs/default",
  "htmlPageItems": [],
  "templateName": "cub-campaign-content-page",
+ "brandSlug": "",
  "componentsResourceTypes": [
   "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
   "cub-aem-cs/components/cub-content/cub-textb/v1/cub-textb",
@@ -19,7 +20,6 @@
   "wcm/foundation/components/responsivegrid",
   "cub-aem-cs/components/cub-content/cub-anchormenu/v1/cub-anchormenu"
  ],
- "designPath": "/libs/settings/wcm/designs/default",
  "cssClassNames": "cub-campaignpage cub-page page basicpage",
  "language": "zh-TW",
  ":type": "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
@@ -215,6 +215,11 @@
            "communicationid": "00804202602467",
            "hideInSiteMap": "false",
            "navTitle": "Googler專屬薪轉優惠"
+          },
+          "loginInfo": {
+           "loginlink": "https://www.cathaybk.com.tw/mybank/",
+           "enable": true,
+           "logintitle": "登入"
           },
           "siteMenu": [
            {
@@ -3238,11 +3243,6 @@
             "children": []
            }
           ],
-          "loginInfo": {
-           "loginlink": "https://www.cathaybk.com.tw/mybank/",
-           "enable": true,
-           "logintitle": "登入"
-          },
           ":type": "cub-aem-cs/components/cub-content/cub-header/v1/cub-header"
          }
         },
@@ -3603,8 +3603,8 @@
           "hideInSiteMap": "false",
           "navTitle": "Googler專屬薪轉優惠"
          },
-         "btnNumber": 1,
          "mainbButtonText": "查看活動詳情",
+         "btnNumber": 1,
          ":type": "cub-aem-cs/components/cub-content/cub-button/v1/cub-button"
         },
         "cub_linkgroup_copy_c_319883186": {
