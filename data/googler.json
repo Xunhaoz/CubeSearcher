@@ -1,7 +1,4 @@
 {
- "title": "Googler專屬薪轉優惠",
- "lastModifiedDate": 1786524228598,
- "brandSlug": "",
  "componentsResourceTypes": [
   "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
   "cub-aem-cs/components/cub-content/cub-textb/v1/cub-textb",
@@ -17,10 +14,13 @@
   "wcm/foundation/components/responsivegrid",
   "cub-aem-cs/components/cub-content/cub-anchormenu/v1/cub-anchormenu"
  ],
+ "title": "Googler專屬薪轉優惠",
+ "htmlPageItems": [],
+ "lastModifiedDate": 1786524228598,
+ "brandSlug": "",
  "templateName": "cub-campaign-content-page",
  "designPath": "/libs/settings/wcm/designs/default",
  "cssClassNames": "cub-campaignpage cub-page page basicpage",
- "htmlPageItems": [],
  "language": "zh-TW",
  ":type": "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
  ":itemsOrder": [
@@ -61,10 +61,10 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":itemsOrder": [
        "root"
       ],
-      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -99,10 +99,10 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":itemsOrder": [
        "root"
       ],
-      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -3687,10 +3687,10 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":itemsOrder": [
        "root"
       ],
-      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -3725,11 +3725,11 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":itemsOrder": [
        "root",
        "cq:metadata"
       ],
-      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -3767,10 +3767,10 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":itemsOrder": [
        "root"
       ],
-      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -3978,6 +3978,6 @@
    ":type": "wcm/foundation/components/responsivegrid"
   }
  },
- ":hierarchyType": "page",
- ":path": "/cathaybk/personal/event/overview/segment/2026/googler_package"
+ ":path": "/cathaybk/personal/event/overview/segment/2026/googler_package",
+ ":hierarchyType": "page"
 }
