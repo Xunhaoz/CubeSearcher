@@ -1,6 +1,10 @@
 {
  "title": "CUBE卡權益方案",
  "lastModifiedDate": 1796087257753,
+ "htmlPageItems": [],
+ "templateName": "cub-anchor-page",
+ "cssClassNames": "cub-page page basicpage",
+ "designPath": "/libs/settings/wcm/designs/default",
  "brandSlug": "",
  "componentsResourceTypes": [
   "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment",
@@ -17,10 +21,6 @@
   "nt:resource",
   "cub-aem-cs/components/cub-content/cub-anchormenu/v1/cub-anchormenu"
  ],
- "htmlPageItems": [],
- "designPath": "/libs/settings/wcm/designs/default",
- "templateName": "cub-anchor-page",
- "cssClassNames": "cub-page page basicpage",
  "language": "zh-TW",
  ":type": "cub-aem-cs/components/structures/cub-page/v1/cub-page",
  ":items": {
@@ -49,7 +49,6 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -71,7 +70,8 @@
       },
       ":itemsOrder": [
        "root"
-      ]
+      ],
+      "classNames": "aem-xf"
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -87,7 +87,6 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -3238,7 +3237,8 @@
       },
       ":itemsOrder": [
        "root"
-      ]
+      ],
+      "classNames": "aem-xf"
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -3254,7 +3254,6 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -3276,7 +3275,8 @@
       },
       ":itemsOrder": [
        "root"
-      ]
+      ],
+      "classNames": "aem-xf"
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -3507,7 +3507,6 @@
            }
           },
           ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-          "classNames": "aem-xf",
           ":items": {
            "root": {
             "columnCount": 12,
@@ -3668,7 +3667,8 @@
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -3684,7 +3684,6 @@
            }
           },
           ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-          "classNames": "aem-xf",
           ":items": {
            "root": {
             "columnCount": 12,
@@ -3778,7 +3777,8 @@
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -3794,7 +3794,6 @@
            }
           },
           ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-          "classNames": "aem-xf",
           ":items": {
            "root": {
             "columnCount": 12,
@@ -4014,7 +4013,8 @@
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -4030,7 +4030,6 @@
            }
           },
           ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-          "classNames": "aem-xf",
           ":items": {
            "root": {
             "columnCount": 12,
@@ -4399,7 +4398,8 @@
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -4415,7 +4415,6 @@
            }
           },
           ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-          "classNames": "aem-xf",
           ":items": {
            "root": {
             "columnCount": 12,
@@ -4882,7 +4881,8 @@
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -4898,7 +4898,6 @@
            }
           },
           ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-          "classNames": "aem-xf",
           ":items": {
            "root": {
             "columnCount": 12,
@@ -5114,7 +5113,8 @@
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -5130,7 +5130,6 @@
            }
           },
           ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-          "classNames": "aem-xf",
           ":items": {
            "root": {
             "columnCount": 12,
@@ -5211,7 +5210,8 @@
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -5227,7 +5227,6 @@
            }
           },
           ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-          "classNames": "aem-xf",
           ":items": {
            "root": {
             "columnCount": 12,
@@ -5980,7 +5979,8 @@
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -5996,7 +5996,6 @@
            }
           },
           ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-          "classNames": "aem-xf",
           ":items": {
            "root": {
             "columnCount": 12,
@@ -6534,7 +6533,8 @@
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -6550,7 +6550,6 @@
            }
           },
           ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-          "classNames": "aem-xf",
           ":items": {
            "root": {
             "columnCount": 12,
@@ -7162,7 +7161,8 @@
           ":itemsOrder": [
            "root",
            "cq:metadata"
-          ]
+          ],
+          "classNames": "aem-xf"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
         },
@@ -7210,7 +7210,6 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -7236,7 +7235,8 @@
       ":itemsOrder": [
        "root",
        "cq:metadata"
-      ]
+      ],
+      "classNames": "aem-xf"
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -7252,7 +7252,6 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
-      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -7403,7 +7402,8 @@
       },
       ":itemsOrder": [
        "root"
-      ]
+      ],
+      "classNames": "aem-xf"
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -7458,6 +7458,6 @@
  ":itemsOrder": [
   "root"
  ],
- ":path": "/cathaybk/personal/product/credit-card/cards/cube-list",
- ":hierarchyType": "page"
+ ":hierarchyType": "page",
+ ":path": "/cathaybk/personal/product/credit-card/cards/cube-list"
 }
