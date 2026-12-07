@@ -1,9 +1,6 @@
 {
- "designPath": "/libs/settings/wcm/designs/default",
- "htmlPageItems": [],
  "title": "CUBE卡權益方案",
  "lastModifiedDate": 1796087257753,
- "brandSlug": "",
  "componentsResourceTypes": [
   "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment",
   "cub-aem-cs/components/structures/cub-page/v1/cub-page",
@@ -19,7 +16,10 @@
   "nt:resource",
   "cub-aem-cs/components/cub-content/cub-anchormenu/v1/cub-anchormenu"
  ],
+ "brandSlug": "",
  "templateName": "cub-anchor-page",
+ "htmlPageItems": [],
+ "designPath": "/libs/settings/wcm/designs/default",
  "cssClassNames": "cub-page page basicpage",
  "language": "zh-TW",
  ":type": "cub-aem-cs/components/structures/cub-page/v1/cub-page",
@@ -7359,7 +7359,6 @@
             "alt": null
            }
           },
-          "alphaDomain": "www.cathaybk.com.tw",
           "socialMedias": [
            {
             "jcr:primaryType": "nt:unstructured",
@@ -7390,6 +7389,7 @@
             "text": "Linkedin"
            }
           ],
+          "alphaDomain": "www.cathaybk.com.tw",
           ":type": "cub-aem-cs/components/cub-content/cub-footer/v1/cub-footer"
          }
         },
