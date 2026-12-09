@@ -19,14 +19,16 @@
   "cub-aem-cs/components/cub-content/cub-anchormenu/v1/cub-anchormenu"
  ],
  "templateName": "cub-campaign-content-page",
- "designPath": "/libs/settings/wcm/designs/default",
  "cssClassNames": "cub-campaignpage cub-page page basicpage",
+ "designPath": "/libs/settings/wcm/designs/default",
  "language": "zh-TW",
  ":type": "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
+ ":itemsOrder": [
+  "root"
+ ],
  ":items": {
   "root": {
    "columnCount": 12,
-   "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
    "columnClassNames": {
     "cub_experiencefragme_2081900506": "aem-GridColumn aem-GridColumn--default--12",
     "cub_experiencefragme_1743536487": "aem-GridColumn aem-GridColumn--default--12",
@@ -36,6 +38,16 @@
     "responsivegrid": "aem-GridColumn aem-GridColumn--default--12",
     "cub_experiencefragme": "aem-GridColumn aem-GridColumn--default--12"
    },
+   "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
+   ":itemsOrder": [
+    "cub_experiencefragme_2081900506",
+    "cub_experiencefragme_1951693853",
+    "responsivegrid",
+    "cub_experiencefragme_1743536487",
+    "cub_experiencefragme_141951441",
+    "cub_experiencefragme",
+    "cub_redirect"
+   ],
    ":items": {
     "cub_experiencefragme_2081900506": {
      "experienceFragment": {
@@ -49,29 +61,29 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
+      ":itemsOrder": [
+       "root"
+      ],
       ":items": {
        "root": {
         "columnCount": 12,
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnClassNames": {
          "cub_gascript": "aem-GridColumn aem-GridColumn--default--12"
         },
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
+        ":itemsOrder": [
+         "cub_gascript"
+        ],
         ":items": {
          "cub_gascript": {
           ":type": "cub-aem-cs/components/cub-content/cub-gascript/v1/cub-gascript",
           "gaScript": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\r\nnew Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\r\nj=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\r\n'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\r\n})(window,document,'script','dataLayer','GTM-M27PT9');"
          }
         },
-        ":itemsOrder": [
-         "cub_gascript"
-        ],
         ":type": "cub-aem-cs/components/container"
        }
-      },
-      ":itemsOrder": [
-       "root"
-      ],
-      "classNames": "aem-xf"
+      }
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -87,13 +99,20 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
+      ":itemsOrder": [
+       "root"
+      ],
       ":items": {
        "root": {
         "columnCount": 12,
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnClassNames": {
          "cub_header": "aem-GridColumn aem-GridColumn--default--12"
         },
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
+        ":itemsOrder": [
+         "cub_header"
+        ],
         ":items": {
          "cub_header": {
           "contentTrees": [
@@ -3246,29 +3265,24 @@
           ":type": "cub-aem-cs/components/cub-content/cub-header/v1/cub-header"
          }
         },
-        ":itemsOrder": [
-         "cub_header"
-        ],
         ":type": "cub-aem-cs/components/container"
        }
-      },
-      ":itemsOrder": [
-       "root"
-      ],
-      "classNames": "aem-xf"
+      }
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
     "responsivegrid": {
      "columnCount": 12,
-     "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
      "columnClassNames": {
       "cub_main": "aem-GridColumn aem-GridColumn--default--12"
      },
+     "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
+     ":itemsOrder": [
+      "cub_main"
+     ],
      ":items": {
       "cub_main": {
        "columnCount": 12,
-       "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
        "columnClassNames": {
         "cub_textb_759010858_": "aem-GridColumn aem-GridColumn--default--12",
         "cub_anchormenu": "aem-GridColumn aem-GridColumn--default--12",
@@ -3289,6 +3303,27 @@
         "cub_textb_202333918__1543508262": "aem-GridColumn aem-GridColumn--default--12",
         "cub_notice_copy": "aem-GridColumn aem-GridColumn--default--12"
        },
+       "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
+       ":itemsOrder": [
+        "cub_campaignkvbanner",
+        "cub_anchormenu",
+        "cub_breadcrumb",
+        "cub_linkgroup",
+        "cub_textb_759010858__2025393889",
+        "cub_textb_759010858_",
+        "cub_textb_759010858__1861691247",
+        "cub_textb_202333918_",
+        "cub_textb_202333918__76285248",
+        "cub_linkgroup_copy_1216935210",
+        "cub_textb_202333918__26197013",
+        "cub_textb_202333918__1543508262",
+        "cub_linkgroup_copy",
+        "cub_textb_copy_copy_",
+        "cub_button_copy_copy",
+        "cub_linkgroup_copy_c_319883186",
+        "cub_textb_copy_15834",
+        "cub_notice_copy"
+       ],
        ":items": {
         "cub_campaignkvbanner": {
          "title": "Googler薪轉帳戶 就選國泰世華",
@@ -3635,32 +3670,9 @@
          ":type": "cub-aem-cs/components/cub-content/cub-notice/v1/cub-notice"
         }
        },
-       ":itemsOrder": [
-        "cub_campaignkvbanner",
-        "cub_anchormenu",
-        "cub_breadcrumb",
-        "cub_linkgroup",
-        "cub_textb_759010858__2025393889",
-        "cub_textb_759010858_",
-        "cub_textb_759010858__1861691247",
-        "cub_textb_202333918_",
-        "cub_textb_202333918__76285248",
-        "cub_linkgroup_copy_1216935210",
-        "cub_textb_202333918__26197013",
-        "cub_textb_202333918__1543508262",
-        "cub_linkgroup_copy",
-        "cub_textb_copy_copy_",
-        "cub_button_copy_copy",
-        "cub_linkgroup_copy_c_319883186",
-        "cub_textb_copy_15834",
-        "cub_notice_copy"
-       ],
        ":type": "cub-aem-cs/components/cub-content/cub-main/v1/cub-main"
       }
      },
-     ":itemsOrder": [
-      "cub_main"
-     ],
      ":type": "wcm/foundation/components/responsivegrid"
     },
     "cub_experiencefragme_1743536487": {
@@ -3675,29 +3687,29 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
+      ":itemsOrder": [
+       "root"
+      ],
       ":items": {
        "root": {
         "columnCount": 12,
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnClassNames": {
          "cub_htmlscript": "aem-GridColumn aem-GridColumn--default--12"
         },
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
+        ":itemsOrder": [
+         "cub_htmlscript"
+        ],
         ":items": {
          "cub_htmlscript": {
           ":type": "cub-aem-cs/components/cub-content/cub-htmlscript/v1/cub-htmlscript",
           "htmlScript": "<div class=\"hidden\">\r\n<!-- 大標題 -->\r\n<div class=\"mb-[15px]\">\r\n    <h3 class=\"text-2xl font-cathay-medium text-cathay-greenDark_2 mb-4\"></h3>\r\n</div>\r\n\r\n<!-- 副標題 -->\r\n<p class=\"text-xl mb-2.5 break-all font-cathay-medium\"></p>\r\n\r\n<!-- 內文文字 -->\r\n<p class=\"mb-2.5\"></p>\r\n\r\n<!-- 文字連結-單獨 -->\r\n<a class=\"flex items-center group\" href=\" URL \">\r\n    <span class=\"text-cathay-green me-[5px] leading-none group-hover:text-cathay-greenDark\"></span>\r\n    <div class=\"iconfont icon-line-arrow-right text-cathay-green text-[20px] group-hover:text-cathay-greenDark\"></div>\r\n</a>\r\n\r\n<!-- 文字連結-內文中 -->\r\n<a class=\"text-cathay-green cursor-pointer underline hover:text-cathay-greenDark\" href=\"URL\"></a>\r\n\r\n<!-- 項目符號-數字1.2.3 -->\r\n<ol class=\"ps-[29px] list-decimal my-4\">\r\n    <li class=\"mb-2.5 ps-[5px]\"></li>\r\n    <li class=\"mb-2.5 ps-[5px]\"></li>\r\n    <li class=\"mb-2.5 ps-[5px]\"></li>\r\n</ol>\r\n\r\n<!-- 項目符號-數字(1)(2)(3)  -->\r\n<ol class=\"list-decimal ps-[29px]  my-4\">\r\n    <li class=\"mb-2.5 ps-[5px]\"></li>\r\n    <ul class=\"list-none list-brace ps-[29px] \">\r\n        <li class=\"mb-2.5 ps-[5px]\"></li>\r\n        <li class=\"mb-2.5 ps-[5px]\"></li>\r\n    </ul>\r\n</ol>\r\n\r\n<!-- 項目符號-圓點 -->\r\n<ol class=\"ps-[29px] list-disc my-4\">\r\n    <li class=\"mb-2.5 ps-[5px]\"></li>\r\n    <ul class=\"ps-[29px] list-disc \">\r\n        <li class=\"mb-2.5 ps-[5px]\"></li>\r\n        <li class=\"mb-2.5 ps-[5px]\"></li>\r\n        <li class=\"mb-2.5 ps-[5px]\"></li>\r\n    </ul>\r\n    <li class=\"mb-2.5 ps-[5px]\"></li>\r\n</ol>\r\n\r\n<!-- 強調文字 -->\r\n<b class=\"text-cathay-orange\"></b>\r\n\r\n<!-- 按鈕 - 綠色按鈕 -->\r\n<a href=\"URL\"\r\n    class=\"mx-2.5 py-3 border border-cathay-greenDark_2 text-center text-white bg-cathay-greenDark_2 rounded-[5px] cursor-pointer p-0 w-[122px] duration-300 tablet:mx-[15px] tablet:w-[142px] desktop:w-[162px]  tablet:px-2.5 desktop:px-5 tablet:hover:shadow-[rgba(0,44,23,.3)_0_8px_20px_-5px] tablet:hover:-translate-y-0.5\"></a>\r\n<a href=\"URL\"\r\n    class=\"mx-2.5 py-3 border border-cathay-greenDark_2 text-center text-cathay-greenDark_2 bg-white rounded-[5px] cursor-pointer p-0 w-[122px] duration-300 tablet:mx-[15px] tablet:w-[142px] desktop:w-[162px]  tablet:px-2.5 desktop:px-5 tablet:hover:shadow-[rgba(0,44,23,.3)_0_8px_20px_-5px] tablet:hover:-translate-y-0.5\"></a>\r\n\r\n<!-- 按鈕 - 藍色按鈕 -->\r\n<a href=\"URL\"\r\n    class=\"mx-2.5 py-3 border border-cathay-blue text-center text-white bg-cathay-blue rounded-[5px] cursor-pointer p-0 w-[122px] duration-300 tablet:mx-[15px] tablet:w-[142px] desktop:w-[162px]  tablet:px-2.5 desktop:px-5 tablet:hover:shadow-[rgba(0,40,61,.3)_0_8px_20px_-5px] tablet:hover:-translate-y-0.5\"></a>\r\n<a href=\"URL\"\r\n    class=\"mx-2.5 py-3 border border-cathay-blue text-center text-cathay-blue bg-white rounded-[5px] cursor-pointer p-0 w-[122px] duration-300 tablet:mx-[15px] tablet:w-[142px] desktop:w-[162px]  tablet:px-2.5 desktop:px-5 tablet:hover:shadow-[rgba(0,40,61,.3)_0_8px_20px_-5px] tablet:hover:-translate-y-0.5\"></a>\r\n\r\n<!-- 按鈕 - 停用按鈕 -->\r\n<a href=\"URL\"\r\n    class=\"mx-2.5 py-3 border border-cathay-grayDark text-center text-cathay-grayDark bg-white rounded-[5px] cursor-not-allowed p-0 w-[122px] duration-300 tablet:mx-[15px] tablet:w-[142px] desktop:w-[162px]  tablet:px-2.5 desktop:px-5\"></a>\r\n\r\n<!--  按鈕 - 一顆按鈕擺放方式 -->\r\n<div class=\"flex justify-center my-4\">\r\n    <a href=\"URL\"\r\n        class=\"mx-2.5 py-3 border border-cathay-greenDark_2 text-center text-white bg-cathay-greenDark_2 rounded-[5px] cursor-pointer p-0 w-[122px] duration-300 tablet:mx-[15px] tablet:w-[142px] desktop:w-[162px]  tablet:px-2.5 desktop:px-5 tablet:hover:shadow-[rgba(0,44,23,.3)_0_8px_20px_-5px] tablet:hover:-translate-y-0.5\"></a>\r\n</div>\r\n\r\n<!--  按鈕 - 兩顆按鈕擺放方式 -->\r\n<div class=\"flex justify-center my-4\">\r\n    <a href=\"URL\"\r\n        class=\"mx-2.5 py-3 border border-cathay-greenDark_2 text-center text-cathay-greenDark_2 bg-white rounded-[5px] cursor-pointer p-0 w-[122px] duration-300 tablet:mx-[15px] tablet:w-[142px] desktop:w-[162px]  tablet:px-2.5 desktop:px-5 tablet:hover:shadow-[rgba(0,44,23,.3)_0_8px_20px_-5px] tablet:hover:-translate-y-0.5\"></a>\r\n    <a href=\"URL\"\r\n        class=\"mx-2.5 py-3 border border-cathay-greenDark_2 text-center text-white bg-cathay-greenDark_2 rounded-[5px] cursor-pointer p-0 w-[122px] duration-300 tablet:mx-[15px] tablet:w-[142px] desktop:w-[162px]  tablet:px-2.5 desktop:px-5 tablet:hover:shadow-[rgba(0,44,23,.3)_0_8px_20px_-5px] tablet:hover:-translate-y-0.5\"></a>\r\n</div>\r\n\r\n<!-- 橫式表格 -->\r\n<div class=\"w-full my-4\">\r\n    <div class=\"flex\">\r\n        <div\r\n            class=\"flex-1 p-5 border border-cathay-grayLine bg-cathay-greenTable text-sm text-center font-cathay-medium tablet:px-5\">\r\n            </div>\r\n        <div class=\"flex-1 p-5 border-l-0 border border-cathay-grayLine bg-white text-sm text-center tablet:px2.5\">\r\n        </div>\r\n        <div class=\"flex-1 p-5 border-l-0 border border-cathay-grayLine bg-white text-sm text-center tablet:px2.5\">\r\n        </div>\r\n        <div class=\"flex-1 p-5 border-l-0 border border-cathay-grayLine bg-white text-sm text-center tablet:px2.5\">\r\n        </div>\r\n    </div>\r\n    <div class=\"flex mt-[-1px]\">\r\n        <div\r\n            class=\"flex-1 p-5 border border-cathay-grayLine bg-cathay-greenTable text-sm text-center font-cathay-medium tablet:px-5\">\r\n            </div>\r\n        <div class=\"flex-1 p-5 border-l-0 border border-cathay-grayLine bg-white text-sm text-center tablet:px2.5\">\r\n        </div>\r\n        <div class=\"flex-1 p-5 border-l-0 border border-cathay-grayLine bg-white text-sm text-center tablet:px2.5\">\r\n        </div>\r\n        <div class=\"flex-1 p-5 border-l-0 border border-cathay-grayLine bg-white text-sm text-center tablet:px2.5\">\r\n        </div>\r\n    </div>\r\n</div>\r\n\r\n<!-- 直式表格 -->\r\n<table class=\"bg-white w-full\">\r\n    <thead>\r\n        <tr>\r\n            <th\r\n                class=\"w-[16.6%] py-[15px] px-2.5 border border-cathay-grayLine bg-cathay-greenTable  font-cathay-medium text-sm leading-normal text-center font-normal tablet:px-5\">\r\n                </th>\r\n            <th\r\n                class=\"w-[16.6%] py-[15px] px-2.5 border border-cathay-grayLine bg-cathay-greenTable  font-cathay-medium text-sm leading-normal text-center font-normal tablet:px-5\">\r\n                </th>\r\n            <th\r\n                class=\"w-[16.6%] py-[15px] px-2.5 border border-cathay-grayLine bg-cathay-greenTable  font-cathay-medium text-sm leading-normal text-center font-normal tablet:px-5\">\r\n                </th>\r\n        </tr>\r\n    </thead>\r\n    <tbody>\r\n        <tr>\r\n            <td class=\"p-5 border border-cathay-grayLine text-sm leading-normal text-center tablet:px2.5 \"></td>\r\n            <td class=\"p-5 border border-cathay-grayLine text-sm leading-normal text-center tablet:px2.5\"></td>\r\n            <td class=\"p-5 border border-cathay-grayLine text-sm leading-normal text-center tablet:px2.5\"></td>\r\n        </tr>\r\n\r\n        <tr>\r\n            <td class=\"p-5 border border-cathay-grayLine text-sm text-center leading-normal tablet:px2.5\">\r\n                </td>\r\n            <td class=\"p-5 border border-cathay-grayLine text-sm text-center leading-normal tablet:px2.5\">\r\n                </td>\r\n            <td class=\"p-5 border border-cathay-grayLine text-sm text-center leading-normal tablet:px2.5\"></td>\r\n        </tr>\r\n    </tbody>\r\n</table>\r\n</div>"
          }
         },
-        ":itemsOrder": [
-         "cub_htmlscript"
-        ],
         ":type": "cub-aem-cs/components/container"
        }
-      },
-      ":itemsOrder": [
-       "root"
-      ],
-      "classNames": "aem-xf"
+      }
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -3713,33 +3725,33 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
+      ":itemsOrder": [
+       "root",
+       "cq:metadata"
+      ],
       ":items": {
        "root": {
         "columnCount": 12,
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnClassNames": {
          "cub_warning": "aem-GridColumn aem-GridColumn--default--12"
         },
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
+        ":itemsOrder": [
+         "cub_warning"
+        ],
         ":items": {
          "cub_warning": {
           "text": "<div class=\"max-w-[960px]  desktop:w-[960px] m-auto px-5 desktop:px-0 \"><p class=\"mb-2.5 text-lg text-center tracking-[7px] tablet:mb-[18px] desktop:mb-2.5 text-gray-900\">謹慎理財 信用無價</p>\r\n<p class=\"text-base text-cathay-graytextLight\">信用卡暨預借現金之各級別循環信用年利率為6.75％~15％（依本行信用評分制度定期評估，循環利率之基準日為104年9月1日）。<br>\r\n預借現金手續費：預借現金金額乘以3％加上新臺幣150元或美元5元，其他相關費用係依本行網站公告。<br>\r\n由特約商店提供之分期付款優惠，不另收取分期利息及其他相關費用，總費用年百分率為0%。<br>\r\n<br>\r\n為提供您最佳個人化且即時的服務，本網站透過使用Cookies記錄、存取及蒐集您的網路行為活動資料。當您使用本網站，即表示您同意Cookies技術支援。更多資訊請參閱<a class=\"text-cathay-green cursor-pointer underline hover:text-cathay-greenDark\" href=\"https://www.cathaybk.com.tw/cathaybk/about/about/customer-benefits/client-privacy\">隱私權保護政策</a></p>\r\n</div>\r\n",
           ":type": "cub-aem-cs/components/cub-content/cub-warning/v1/cub-warning"
          }
         },
-        ":itemsOrder": [
-         "cub_warning"
-        ],
         ":type": "cub-aem-cs/components/container"
        },
        "cq:metadata": {
         ":type": "nt:unstructured"
        }
-      },
-      ":itemsOrder": [
-       "root",
-       "cq:metadata"
-      ],
-      "classNames": "aem-xf"
+      }
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -3755,14 +3767,22 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
+      ":itemsOrder": [
+       "root"
+      ],
       ":items": {
        "root": {
         "columnCount": 12,
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnClassNames": {
          "cub_footer": "aem-GridColumn aem-GridColumn--default--12",
          "separator": "aem-GridColumn aem-GridColumn--default--12"
         },
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
+        ":itemsOrder": [
+         "separator",
+         "cub_footer"
+        ],
         ":items": {
          "separator": {
           ":type": "cub-aem-cs/components/separator"
@@ -3862,6 +3882,7 @@
             "alt": null
            }
           },
+          "alphaDomain": "www.cathaybk.com.tw",
           "socialMedias": [
            {
             "jcr:primaryType": "nt:unstructured",
@@ -3892,21 +3913,12 @@
             "text": "Linkedin"
            }
           ],
-          "alphaDomain": "www.cathaybk.com.tw",
           ":type": "cub-aem-cs/components/cub-content/cub-footer/v1/cub-footer"
          }
         },
-        ":itemsOrder": [
-         "separator",
-         "cub_footer"
-        ],
         ":type": "cub-aem-cs/components/container"
        }
-      },
-      ":itemsOrder": [
-       "root"
-      ],
-      "classNames": "aem-xf"
+      }
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -3963,21 +3975,9 @@
      ":type": "cub-aem-cs/components/cub-content/cub-redirect/v1/cub-redirect"
     }
    },
-   ":itemsOrder": [
-    "cub_experiencefragme_2081900506",
-    "cub_experiencefragme_1951693853",
-    "responsivegrid",
-    "cub_experiencefragme_1743536487",
-    "cub_experiencefragme_141951441",
-    "cub_experiencefragme",
-    "cub_redirect"
-   ],
    ":type": "wcm/foundation/components/responsivegrid"
   }
  },
- ":itemsOrder": [
-  "root"
- ],
  ":hierarchyType": "page",
  ":path": "/cathaybk/personal/event/overview/segment/2026/googler_package"
 }
