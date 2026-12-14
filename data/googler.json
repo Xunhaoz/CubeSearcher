@@ -1,8 +1,9 @@
 {
  "title": "Googler專屬薪轉優惠",
  "lastModifiedDate": 1786524228598,
- "htmlPageItems": [],
  "templateName": "cub-campaign-content-page",
+ "cssClassNames": "cub-campaignpage cub-page page basicpage",
+ "designPath": "/libs/settings/wcm/designs/default",
  "brandSlug": "",
  "componentsResourceTypes": [
   "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
@@ -19,14 +20,13 @@
   "wcm/foundation/components/responsivegrid",
   "cub-aem-cs/components/cub-content/cub-anchormenu/v1/cub-anchormenu"
  ],
- "cssClassNames": "cub-campaignpage cub-page page basicpage",
- "designPath": "/libs/settings/wcm/designs/default",
+ "htmlPageItems": [],
  "language": "zh-TW",
- ":type": "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
+ ":hierarchyType": "page",
  ":items": {
   "root": {
-   "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
    "columnCount": 12,
+   "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
    "columnClassNames": {
     "cub_experiencefragme_2081900506": "aem-GridColumn aem-GridColumn--default--12",
     "cub_experiencefragme_1743536487": "aem-GridColumn aem-GridColumn--default--12",
@@ -48,11 +48,10 @@
         "repo:modifyDate": "2024-06-24T07:24:23Z"
        }
       },
-      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       ":items": {
        "root": {
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnCount": 12,
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnClassNames": {
          "cub_gascript": "aem-GridColumn aem-GridColumn--default--12"
         },
@@ -71,6 +70,7 @@
       ":itemsOrder": [
        "root"
       ],
+      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       "classNames": "aem-xf"
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
@@ -86,11 +86,10 @@
         "repo:modifyDate": "2024-04-11T08:41:33Z"
        }
       },
-      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       ":items": {
        "root": {
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnCount": 12,
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnClassNames": {
          "cub_header": "aem-GridColumn aem-GridColumn--default--12"
         },
@@ -3255,20 +3254,21 @@
       ":itemsOrder": [
        "root"
       ],
+      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       "classNames": "aem-xf"
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
     "responsivegrid": {
-     "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
      "columnCount": 12,
+     "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
      "columnClassNames": {
       "cub_main": "aem-GridColumn aem-GridColumn--default--12"
      },
      ":items": {
       "cub_main": {
-       "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
        "columnCount": 12,
+       "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
        "columnClassNames": {
         "cub_textb_759010858_": "aem-GridColumn aem-GridColumn--default--12",
         "cub_anchormenu": "aem-GridColumn aem-GridColumn--default--12",
@@ -3674,11 +3674,10 @@
         "repo:modifyDate": "2024-04-11T08:43:35Z"
        }
       },
-      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       ":items": {
        "root": {
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnCount": 12,
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnClassNames": {
          "cub_htmlscript": "aem-GridColumn aem-GridColumn--default--12"
         },
@@ -3697,6 +3696,7 @@
       ":itemsOrder": [
        "root"
       ],
+      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       "classNames": "aem-xf"
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
@@ -3712,11 +3712,10 @@
         "repo:modifyDate": "2024-04-11T08:41:54Z"
        }
       },
-      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       ":items": {
        "root": {
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnCount": 12,
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnClassNames": {
          "cub_warning": "aem-GridColumn aem-GridColumn--default--12"
         },
@@ -3739,6 +3738,7 @@
        "root",
        "cq:metadata"
       ],
+      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       "classNames": "aem-xf"
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
@@ -3754,11 +3754,10 @@
         "repo:modifyDate": "2024-04-11T08:42:29Z"
        }
       },
-      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       ":items": {
        "root": {
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnCount": 12,
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnClassNames": {
          "cub_footer": "aem-GridColumn aem-GridColumn--default--12",
          "separator": "aem-GridColumn aem-GridColumn--default--12"
@@ -3862,7 +3861,6 @@
             "alt": null
            }
           },
-          "alphaDomain": "www.cathaybk.com.tw",
           "socialMedias": [
            {
             "jcr:primaryType": "nt:unstructured",
@@ -3893,6 +3891,7 @@
             "text": "Linkedin"
            }
           ],
+          "alphaDomain": "www.cathaybk.com.tw",
           ":type": "cub-aem-cs/components/cub-content/cub-footer/v1/cub-footer"
          }
         },
@@ -3906,6 +3905,7 @@
       ":itemsOrder": [
        "root"
       ],
+      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       "classNames": "aem-xf"
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
@@ -3978,6 +3978,6 @@
  ":itemsOrder": [
   "root"
  ],
- ":hierarchyType": "page",
- ":path": "/cathaybk/personal/event/overview/segment/2026/googler_package"
+ ":path": "/cathaybk/personal/event/overview/segment/2026/googler_package",
+ ":type": "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage"
 }
