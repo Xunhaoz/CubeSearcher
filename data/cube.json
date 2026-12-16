@@ -1,5 +1,6 @@
 {
  "title": "CUBE卡權益方案",
+ "htmlPageItems": [],
  "lastModifiedDate": 1797304736615,
  "brandSlug": "",
  "componentsResourceTypes": [
@@ -20,14 +21,12 @@
   "cub-aem-cs/components/cub-content/cub-tabs/v1/cub-tabs"
  ],
  "templateName": "cub-anchor-page",
- "htmlPageItems": [],
- "cssClassNames": "cub-page page basicpage",
  "designPath": "/libs/settings/wcm/designs/default",
+ "cssClassNames": "cub-page page basicpage",
  "language": "zh-TW",
  ":type": "cub-aem-cs/components/structures/cub-page/v1/cub-page",
  ":items": {
   "root": {
-   "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
    "columnCount": 12,
    "columnClassNames": {
     "cub_experiencefragme_1305994824": "aem-GridColumn aem-GridColumn--default--12",
@@ -38,6 +37,7 @@
     "cub_experiencefragme_1858489975": "aem-GridColumn aem-GridColumn--default--12",
     "cub_experiencefragme": "aem-GridColumn aem-GridColumn--default--12"
    },
+   "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
    ":items": {
     "cub_experiencefragme": {
      "experienceFragment": {
@@ -51,13 +51,14 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnCount": 12,
         "columnClassNames": {
          "cub_gascript": "aem-GridColumn aem-GridColumn--default--12"
         },
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         ":items": {
          "cub_gascript": {
           ":type": "cub-aem-cs/components/cub-content/cub-gascript/v1/cub-gascript",
@@ -72,8 +73,7 @@
       },
       ":itemsOrder": [
        "root"
-      ],
-      "classNames": "aem-xf"
+      ]
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -89,13 +89,14 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnCount": 12,
         "columnClassNames": {
          "cub_header": "aem-GridColumn aem-GridColumn--default--12"
         },
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         ":items": {
          "cub_header": {
           "contentTrees": [
@@ -3240,8 +3241,7 @@
       },
       ":itemsOrder": [
        "root"
-      ],
-      "classNames": "aem-xf"
+      ]
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -3257,13 +3257,14 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnCount": 12,
         "columnClassNames": {
          "cub_htmlscript": "aem-GridColumn aem-GridColumn--default--12"
         },
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         ":items": {
          "cub_htmlscript": {
           ":type": "cub-aem-cs/components/cub-content/cub-htmlscript/v1/cub-htmlscript",
@@ -3278,13 +3279,11 @@
       },
       ":itemsOrder": [
        "root"
-      ],
-      "classNames": "aem-xf"
+      ]
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
     "responsivegrid": {
-     "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
      "columnCount": 12,
      "columnClassNames": {
       "cub_anchormenu": "aem-GridColumn aem-GridColumn--default--12",
@@ -3292,6 +3291,7 @@
       "cub_main": "aem-GridColumn aem-GridColumn--default--12",
       "cub_breadcrumb": "aem-GridColumn aem-GridColumn--default--12"
      },
+     "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
      ":items": {
       "cub_cubesearchkvbann": {
        "content": {
@@ -3482,11 +3482,11 @@
        }
       },
       "cub_main": {
-       "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
        "columnCount": 12,
        "columnClassNames": {
         "cub_tabs": "aem-GridColumn aem-GridColumn--default--12"
        },
+       "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
        ":items": {
         "cub_tabs": {
          "topSpace": 0,
@@ -3500,7 +3500,6 @@
           ],
           ":items": {
            "item_1_copy": {
-            "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
             "columnCount": 12,
             "columnClassNames": {
              "cub_experiencefragme_180519412": "aem-GridColumn aem-GridColumn--default--12",
@@ -3515,6 +3514,7 @@
              "cub_experiencefragme": "aem-GridColumn aem-GridColumn--default--12",
              "cub_notice_copy_copy": "aem-GridColumn aem-GridColumn--default--12"
             },
+            "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
             ":items": {
              "cub_experiencefragme": {
               "experienceFragment": {
@@ -3528,13 +3528,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "FPC",
@@ -3688,8 +3689,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -3705,13 +3705,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "PXPayPlus",
@@ -3798,8 +3799,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -3815,13 +3815,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "digital",
@@ -4034,8 +4035,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -4051,13 +4051,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "shopdine",
@@ -4419,8 +4420,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -4436,13 +4436,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "travel",
@@ -4902,8 +4903,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -4919,13 +4919,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "select",
@@ -5134,8 +5135,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -5151,13 +5151,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "B001",
@@ -5231,8 +5232,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -5248,13 +5248,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "jcbjprewards",
@@ -6000,8 +6001,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -6017,13 +6017,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co_1581592217": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co_1581592217": {
                    "anchorKey": "birthday",
@@ -6554,8 +6555,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -6571,13 +6571,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "kids",
@@ -7182,8 +7183,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -7212,7 +7212,6 @@
             "cq:panelTitle": "目前權益"
            },
            "item_1": {
-            "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
             "columnCount": 12,
             "columnClassNames": {
              "cub_experiencefragme_180519412": "aem-GridColumn aem-GridColumn--default--12",
@@ -7226,6 +7225,7 @@
              "cub_experiencefragme": "aem-GridColumn aem-GridColumn--default--12",
              "cub_notice_copy_copy": "aem-GridColumn aem-GridColumn--default--12"
             },
+            "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
             ":items": {
              "cub_experiencefragme": {
               "experienceFragment": {
@@ -7239,13 +7239,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "FPC",
@@ -7399,8 +7400,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -7416,13 +7416,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "PXPayPlus",
@@ -7513,8 +7514,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -7530,13 +7530,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "digital",
@@ -7744,8 +7745,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -7761,13 +7761,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "shopdine",
@@ -8128,8 +8129,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -8145,13 +8145,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "travel",
@@ -8649,8 +8650,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -8666,13 +8666,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "select",
@@ -8837,8 +8838,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -8854,13 +8854,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "B001",
@@ -8934,8 +8935,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -8951,13 +8951,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co_1581592217": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co_1581592217": {
                    "anchorKey": "birthday",
@@ -9502,8 +9503,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -9519,13 +9519,14 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
-                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  "columnCount": 12,
                  "columnClassNames": {
                   "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                  },
+                 "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "kids",
@@ -10158,8 +10159,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -10207,7 +10207,6 @@
          ":type": "cub-aem-cs/components/cub-content/cub-tabs/v1/cub-tabs",
          ":items": {
           "item_1_copy": {
-           "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
            "columnCount": 12,
            "columnClassNames": {
             "cub_experiencefragme_180519412": "aem-GridColumn aem-GridColumn--default--12",
@@ -10222,6 +10221,7 @@
             "cub_experiencefragme": "aem-GridColumn aem-GridColumn--default--12",
             "cub_notice_copy_copy": "aem-GridColumn aem-GridColumn--default--12"
            },
+           "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
            ":items": {
             "cub_experiencefragme": {
              "experienceFragment": {
@@ -10235,13 +10235,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "FPC",
@@ -10395,8 +10396,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -10412,13 +10412,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "PXPayPlus",
@@ -10505,8 +10506,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -10522,13 +10522,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "digital",
@@ -10741,8 +10742,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -10758,13 +10758,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "shopdine",
@@ -11126,8 +11127,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -11143,13 +11143,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "travel",
@@ -11609,8 +11610,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -11626,13 +11626,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "select",
@@ -11841,8 +11842,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -11858,13 +11858,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "B001",
@@ -11938,8 +11939,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -11955,13 +11955,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "jcbjprewards",
@@ -12707,8 +12708,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -12724,13 +12724,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co_1581592217": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co_1581592217": {
                   "anchorKey": "birthday",
@@ -13261,8 +13262,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -13278,13 +13278,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "kids",
@@ -13889,8 +13890,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -13919,7 +13919,6 @@
            "cq:panelTitle": "目前權益"
           },
           "item_1": {
-           "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
            "columnCount": 12,
            "columnClassNames": {
             "cub_experiencefragme_180519412": "aem-GridColumn aem-GridColumn--default--12",
@@ -13933,6 +13932,7 @@
             "cub_experiencefragme": "aem-GridColumn aem-GridColumn--default--12",
             "cub_notice_copy_copy": "aem-GridColumn aem-GridColumn--default--12"
            },
+           "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
            ":items": {
             "cub_experiencefragme": {
              "experienceFragment": {
@@ -13946,13 +13946,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "FPC",
@@ -14106,8 +14107,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -14123,13 +14123,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "PXPayPlus",
@@ -14220,8 +14221,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -14237,13 +14237,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "digital",
@@ -14451,8 +14452,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -14468,13 +14468,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "shopdine",
@@ -14835,8 +14836,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -14852,13 +14852,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "travel",
@@ -15356,8 +15357,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -15373,13 +15373,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "select",
@@ -15544,8 +15545,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -15561,13 +15561,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "B001",
@@ -15641,8 +15642,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -15658,13 +15658,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co_1581592217": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co_1581592217": {
                   "anchorKey": "birthday",
@@ -16209,8 +16210,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -16226,13 +16226,14 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
-                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 "columnCount": 12,
                 "columnClassNames": {
                  "cub_cubelisttitle_co": "aem-GridColumn aem-GridColumn--default--12"
                 },
+                "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "kids",
@@ -16865,8 +16866,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -16935,13 +16935,14 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnCount": 12,
         "columnClassNames": {
          "cub_warning": "aem-GridColumn aem-GridColumn--default--12"
         },
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         ":items": {
          "cub_warning": {
           "text": "<div class=\"max-w-[960px] desktop:w-[960px] m-auto px-5 desktop:px-0 \"><p class=\"mb-2.5 text-lg text-center tracking-[7px] tablet:mb-[18px] desktop:mb-2.5 text-gray-900\">謹慎理財 信用無價</p>\r\n<p class=\"text-base text-cathay-graytextLight\">信用卡暨預借現金之各級別循環信用年利率為6.75％~15％（依本行信用評分制度定期評估，循環利率之基準日為104年9月1日）。<br>\r\n預借現金手續費：預借現金金額乘以3％加上新臺幣150元或美元5元，其他相關費用係依本行網站公告。<br>\r\n<br>\r\n為提供您最佳個人化且即時的服務，本網站透過使用Cookies記錄、存取及蒐集您的網路行為活動資料。當您使用本網站，即表示您同意Cookies技術支援。更多資訊請參閱<a class=\"text-cathay-green cursor-pointer underline hover:text-cathay-greenDark\" href=\"https://www.cathaybk.com.tw/cathaybk/about/about/customer-benefits/client-privacy\">隱私權保護政策</a></p>\r\n</div>\r\n",
@@ -16960,8 +16961,7 @@
       ":itemsOrder": [
        "root",
        "cq:metadata"
-      ],
-      "classNames": "aem-xf"
+      ]
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -16977,14 +16977,15 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnCount": 12,
         "columnClassNames": {
          "cub_footer": "aem-GridColumn aem-GridColumn--default--12",
          "separator": "aem-GridColumn aem-GridColumn--default--12"
         },
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         ":items": {
          "separator": {
           ":type": "cub-aem-cs/components/separator"
@@ -17127,8 +17128,7 @@
       },
       ":itemsOrder": [
        "root"
-      ],
-      "classNames": "aem-xf"
+      ]
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },

@@ -1,8 +1,6 @@
 {
  "title": "Googler專屬薪轉優惠",
  "lastModifiedDate": 1786524228598,
- "templateName": "cub-campaign-content-page",
- "cssClassNames": "cub-campaignpage cub-page page basicpage",
  "designPath": "/libs/settings/wcm/designs/default",
  "brandSlug": "",
  "componentsResourceTypes": [
@@ -20,12 +18,13 @@
   "wcm/foundation/components/responsivegrid",
   "cub-aem-cs/components/cub-content/cub-anchormenu/v1/cub-anchormenu"
  ],
+ "templateName": "cub-campaign-content-page",
  "htmlPageItems": [],
+ "cssClassNames": "cub-campaignpage cub-page page basicpage",
  "language": "zh-TW",
  ":type": "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
  ":items": {
   "root": {
-   "columnCount": 12,
    "columnClassNames": {
     "cub_experiencefragme_2081900506": "aem-GridColumn aem-GridColumn--default--12",
     "cub_experiencefragme_1743536487": "aem-GridColumn aem-GridColumn--default--12",
@@ -35,6 +34,7 @@
     "responsivegrid": "aem-GridColumn aem-GridColumn--default--12",
     "cub_experiencefragme": "aem-GridColumn aem-GridColumn--default--12"
    },
+   "columnCount": 12,
    "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
    ":items": {
     "cub_experiencefragme_2081900506": {
@@ -52,10 +52,10 @@
       "classNames": "aem-xf",
       ":items": {
        "root": {
-        "columnCount": 12,
         "columnClassNames": {
          "cub_gascript": "aem-GridColumn aem-GridColumn--default--12"
         },
+        "columnCount": 12,
         "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         ":items": {
          "cub_gascript": {
@@ -90,10 +90,10 @@
       "classNames": "aem-xf",
       ":items": {
        "root": {
-        "columnCount": 12,
         "columnClassNames": {
          "cub_header": "aem-GridColumn aem-GridColumn--default--12"
         },
+        "columnCount": 12,
         "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         ":items": {
          "cub_header": {
@@ -3260,14 +3260,13 @@
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
     "responsivegrid": {
-     "columnCount": 12,
      "columnClassNames": {
       "cub_main": "aem-GridColumn aem-GridColumn--default--12"
      },
+     "columnCount": 12,
      "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
      ":items": {
       "cub_main": {
-       "columnCount": 12,
        "columnClassNames": {
         "cub_textb_759010858_": "aem-GridColumn aem-GridColumn--default--12",
         "cub_anchormenu": "aem-GridColumn aem-GridColumn--default--12",
@@ -3288,6 +3287,7 @@
         "cub_textb_202333918__1543508262": "aem-GridColumn aem-GridColumn--default--12",
         "cub_notice_copy": "aem-GridColumn aem-GridColumn--default--12"
        },
+       "columnCount": 12,
        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
        ":items": {
         "cub_campaignkvbanner": {
@@ -3678,10 +3678,10 @@
       "classNames": "aem-xf",
       ":items": {
        "root": {
-        "columnCount": 12,
         "columnClassNames": {
          "cub_htmlscript": "aem-GridColumn aem-GridColumn--default--12"
         },
+        "columnCount": 12,
         "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         ":items": {
          "cub_htmlscript": {
@@ -3716,10 +3716,10 @@
       "classNames": "aem-xf",
       ":items": {
        "root": {
-        "columnCount": 12,
         "columnClassNames": {
          "cub_warning": "aem-GridColumn aem-GridColumn--default--12"
         },
+        "columnCount": 12,
         "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         ":items": {
          "cub_warning": {
@@ -3758,11 +3758,11 @@
       "classNames": "aem-xf",
       ":items": {
        "root": {
-        "columnCount": 12,
         "columnClassNames": {
          "cub_footer": "aem-GridColumn aem-GridColumn--default--12",
          "separator": "aem-GridColumn aem-GridColumn--default--12"
         },
+        "columnCount": 12,
         "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         ":items": {
          "separator": {
