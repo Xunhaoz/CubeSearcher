@@ -1,6 +1,5 @@
 {
  "title": "CUBE卡權益方案",
- "templateName": "cub-anchor-page",
  "lastModifiedDate": 1797304736615,
  "brandSlug": "",
  "componentsResourceTypes": [
@@ -20,8 +19,9 @@
   "cub-aem-cs/components/cub-content/cub-anchormenu/v1/cub-anchormenu",
   "cub-aem-cs/components/cub-content/cub-tabs/v1/cub-tabs"
  ],
- "designPath": "/libs/settings/wcm/designs/default",
+ "templateName": "cub-anchor-page",
  "cssClassNames": "cub-page page basicpage",
+ "designPath": "/libs/settings/wcm/designs/default",
  "htmlPageItems": [],
  "language": "zh-TW",
  ":type": "cub-aem-cs/components/structures/cub-page/v1/cub-page",
@@ -51,6 +51,7 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -70,7 +71,6 @@
         ":type": "cub-aem-cs/components/container"
        }
       },
-      "classNames": "aem-xf",
       ":itemsOrder": [
        "root"
       ]
@@ -89,6 +89,7 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -201,11 +202,6 @@
            "sling:resourceType": "cub-aem-cs/components/structures/cub-page/v1/cub-page",
            "initiatorId": "88002",
            "hideInSiteMap": "false"
-          },
-          "loginInfo": {
-           "loginlink": "https://www.cathaybk.com.tw/mybank/",
-           "enable": true,
-           "logintitle": "登入"
           },
           "siteMenu": [
            {
@@ -3229,6 +3225,11 @@
             "children": []
            }
           ],
+          "loginInfo": {
+           "loginlink": "https://www.cathaybk.com.tw/mybank/",
+           "enable": true,
+           "logintitle": "登入"
+          },
           ":type": "cub-aem-cs/components/cub-content/cub-header/v1/cub-header"
          }
         },
@@ -3238,7 +3239,6 @@
         ":type": "cub-aem-cs/components/container"
        }
       },
-      "classNames": "aem-xf",
       ":itemsOrder": [
        "root"
       ]
@@ -3257,6 +3257,7 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -3276,7 +3277,6 @@
         ":type": "cub-aem-cs/components/container"
        }
       },
-      "classNames": "aem-xf",
       ":itemsOrder": [
        "root"
       ]
@@ -3528,6 +3528,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -3685,7 +3686,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -3705,6 +3705,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -3795,7 +3796,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -3815,6 +3815,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -4031,7 +4032,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -4051,6 +4051,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -4416,7 +4417,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -4436,6 +4436,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -4899,7 +4900,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -4919,6 +4919,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -5131,7 +5132,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -5151,6 +5151,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -5228,7 +5229,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -5248,6 +5248,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -5997,7 +5998,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -6017,6 +6017,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -6551,7 +6552,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -6571,6 +6571,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -7179,7 +7180,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -7239,6 +7239,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -7396,7 +7397,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -7416,6 +7416,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -7510,7 +7511,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -7530,6 +7530,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -7741,7 +7742,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -7761,6 +7761,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -8125,7 +8126,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -8145,6 +8145,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -8646,7 +8647,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -8666,6 +8666,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -8834,7 +8835,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -8854,6 +8854,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -8931,7 +8932,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -8951,6 +8951,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -9499,7 +9500,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -9519,6 +9519,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -10155,7 +10156,6 @@
                  "max-cols": "1"
                 }
                },
-               "classNames": "aem-xf",
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
@@ -10198,11 +10198,11 @@
            }
           }
          },
+         "activeItem": "item_1_copy",
          "tabIds": {
           "item_1_copy": "tab1",
           "item_1": "tab2"
          },
-         "activeItem": "item_1_copy",
          "id": "tabs-146a775471",
          ":type": "cub-aem-cs/components/cub-content/cub-tabs/v1/cub-tabs",
          ":items": {
@@ -10235,6 +10235,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -10392,7 +10393,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -10412,6 +10412,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -10502,7 +10503,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -10522,6 +10522,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -10738,7 +10739,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -10758,6 +10758,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -11123,7 +11124,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -11143,6 +11143,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -11606,7 +11607,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -11626,6 +11626,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -11838,7 +11839,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -11858,6 +11858,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -11935,7 +11936,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -11955,6 +11955,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -12704,7 +12705,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -12724,6 +12724,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -13258,7 +13259,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -13278,6 +13278,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -13886,7 +13887,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -13946,6 +13946,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -14103,7 +14104,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -14123,6 +14123,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -14217,7 +14218,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -14237,6 +14237,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -14448,7 +14449,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -14468,6 +14468,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -14832,7 +14833,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -14852,6 +14852,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -15353,7 +15354,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -15373,6 +15373,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -15541,7 +15542,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -15561,6 +15561,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -15638,7 +15639,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -15658,6 +15658,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -16206,7 +16207,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -16226,6 +16226,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -16862,7 +16863,6 @@
                 "max-cols": "1"
                }
               },
-              "classNames": "aem-xf",
               ":itemsOrder": [
                "root",
                "cq:metadata"
@@ -16935,6 +16935,7 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -16957,7 +16958,6 @@
         ":type": "nt:unstructured"
        }
       },
-      "classNames": "aem-xf",
       ":itemsOrder": [
        "root",
        "cq:metadata"
@@ -16977,6 +16977,7 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -17125,7 +17126,6 @@
         ":type": "cub-aem-cs/components/container"
        }
       },
-      "classNames": "aem-xf",
       ":itemsOrder": [
        "root"
       ]
@@ -17184,6 +17184,6 @@
  ":itemsOrder": [
   "root"
  ],
- ":hierarchyType": "page",
- ":path": "/cathaybk/personal/product/credit-card/cards/cube-list"
+ ":path": "/cathaybk/personal/product/credit-card/cards/cube-list",
+ ":hierarchyType": "page"
 }
