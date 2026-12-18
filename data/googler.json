@@ -1,8 +1,9 @@
 {
  "title": "Googler專屬薪轉優惠",
- "htmlPageItems": [],
- "templateName": "cub-campaign-content-page",
  "lastModifiedDate": 1786524228598,
+ "templateName": "cub-campaign-content-page",
+ "htmlPageItems": [],
+ "designPath": "/libs/settings/wcm/designs/default",
  "cssClassNames": "cub-campaignpage cub-page page basicpage",
  "brandSlug": "",
  "componentsResourceTypes": [
@@ -20,8 +21,9 @@
   "wcm/foundation/components/responsivegrid",
   "cub-aem-cs/components/cub-content/cub-anchormenu/v1/cub-anchormenu"
  ],
- "designPath": "/libs/settings/wcm/designs/default",
  "language": "zh-TW",
+ ":path": "/cathaybk/personal/event/overview/segment/2026/googler_package",
+ ":hierarchyType": "page",
  ":type": "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
  ":items": {
   "root": {
@@ -48,8 +50,8 @@
         "repo:modifyDate": "2024-06-24T07:24:23Z"
        }
       },
-      "classNames": "aem-xf",
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -86,8 +88,8 @@
         "repo:modifyDate": "2024-04-11T08:41:33Z"
        }
       },
-      "classNames": "aem-xf",
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -157,7 +159,7 @@
           ],
           "searchInfo": {
            "searchlink": "https://www.cathaybk.com.tw/cathaybk/search/",
-           "enable": true,
+           "enable": false,
            "recommendation": "信用卡\r\nCUBE卡\r\nCUBE App\r\n詐騙預防\r\n資料更新"
           },
           "languageInfo": {
@@ -3603,8 +3605,8 @@
           "hideInSiteMap": "false",
           "navTitle": "Googler專屬薪轉優惠"
          },
-         "btnNumber": 1,
          "mainbButtonText": "查看活動詳情",
+         "btnNumber": 1,
          ":type": "cub-aem-cs/components/cub-content/cub-button/v1/cub-button"
         },
         "cub_linkgroup_copy_c_319883186": {
@@ -3674,8 +3676,8 @@
         "repo:modifyDate": "2024-04-11T08:43:35Z"
        }
       },
-      "classNames": "aem-xf",
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -3712,8 +3714,8 @@
         "repo:modifyDate": "2024-04-11T08:41:54Z"
        }
       },
-      "classNames": "aem-xf",
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -3754,8 +3756,8 @@
         "repo:modifyDate": "2024-04-11T08:42:29Z"
        }
       },
-      "classNames": "aem-xf",
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -3977,7 +3979,5 @@
  },
  ":itemsOrder": [
   "root"
- ],
- ":path": "/cathaybk/personal/event/overview/segment/2026/googler_package",
- ":hierarchyType": "page"
+ ]
 }
