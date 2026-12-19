@@ -1,9 +1,5 @@
 {
  "title": "Googler專屬薪轉優惠",
- "cssClassNames": "cub-campaignpage cub-page page basicpage",
- "lastModifiedDate": 1786524228598,
- "templateName": "cub-campaign-content-page",
- "designPath": "/libs/settings/wcm/designs/default",
  "brandSlug": "",
  "componentsResourceTypes": [
   "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
@@ -21,9 +17,13 @@
   "cub-aem-cs/components/cub-content/cub-anchormenu/v1/cub-anchormenu"
  ],
  "htmlPageItems": [],
+ "lastModifiedDate": 1786524228598,
+ "templateName": "cub-campaign-content-page",
+ "designPath": "/libs/settings/wcm/designs/default",
+ "cssClassNames": "cub-campaignpage cub-page page basicpage",
  "language": "zh-TW",
+ ":type": "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
  ":hierarchyType": "page",
- ":path": "/cathaybk/personal/event/overview/segment/2026/googler_package",
  ":items": {
   "root": {
    "columnCount": 12,
@@ -49,6 +49,7 @@
         "repo:modifyDate": "2024-06-24T07:24:23Z"
        }
       },
+      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       "classNames": "aem-xf",
       ":items": {
        "root": {
@@ -69,7 +70,6 @@
         ":type": "cub-aem-cs/components/container"
        }
       },
-      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       ":itemsOrder": [
        "root"
       ]
@@ -87,6 +87,7 @@
         "repo:modifyDate": "2024-04-11T08:41:33Z"
        }
       },
+      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       "classNames": "aem-xf",
       ":items": {
        "root": {
@@ -3253,7 +3254,6 @@
         ":type": "cub-aem-cs/components/container"
        }
       },
-      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       ":itemsOrder": [
        "root"
       ]
@@ -3454,9 +3454,6 @@
          }
         },
         "cub_linkgroup": {
-         "pageInfo": {
-          "pageTheme": "cathybk"
-         },
          "componentData": {
           "topSpace": 0,
           "anchorKey": "blockname01",
@@ -3465,6 +3462,9 @@
           "imageAlt": null,
           "stages": null,
           "image": null
+         },
+         "pageInfo": {
+          "pageTheme": "cathybk"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-linkgroup/v1/cub-linkgroup"
         },
@@ -3498,9 +3498,6 @@
          ":type": "cub-aem-cs/components/cub-content/cub-textb/v1/cub-textb"
         },
         "cub_linkgroup_copy_1216935210": {
-         "pageInfo": {
-          "pageTheme": "cathybk"
-         },
          "componentData": {
           "topSpace": 0,
           "anchorKey": "blockname05",
@@ -3509,6 +3506,9 @@
           "imageAlt": null,
           "stages": null,
           "image": null
+         },
+         "pageInfo": {
+          "pageTheme": "cathybk"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-linkgroup/v1/cub-linkgroup"
         },
@@ -3523,9 +3523,6 @@
          ":type": "cub-aem-cs/components/cub-content/cub-textb/v1/cub-textb"
         },
         "cub_linkgroup_copy": {
-         "pageInfo": {
-          "pageTheme": "cathybk"
-         },
          "componentData": {
           "topSpace": 0,
           "anchorKey": "blockname02",
@@ -3534,6 +3531,9 @@
           "imageAlt": null,
           "stages": null,
           "image": null
+         },
+         "pageInfo": {
+          "pageTheme": "cathybk"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-linkgroup/v1/cub-linkgroup"
         },
@@ -3604,14 +3604,11 @@
           "hideInSiteMap": "false",
           "navTitle": "Googler專屬薪轉優惠"
          },
-         "btnNumber": 1,
          "mainbButtonText": "查看活動詳情",
+         "btnNumber": 1,
          ":type": "cub-aem-cs/components/cub-content/cub-button/v1/cub-button"
         },
         "cub_linkgroup_copy_c_319883186": {
-         "pageInfo": {
-          "pageTheme": "cathybk"
-         },
          "componentData": {
           "topSpace": 0,
           "anchorKey": "blockname04",
@@ -3620,6 +3617,9 @@
           "imageAlt": null,
           "stages": null,
           "image": null
+         },
+         "pageInfo": {
+          "pageTheme": "cathybk"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-linkgroup/v1/cub-linkgroup"
         },
@@ -3675,6 +3675,7 @@
         "repo:modifyDate": "2024-04-11T08:43:35Z"
        }
       },
+      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       "classNames": "aem-xf",
       ":items": {
        "root": {
@@ -3695,7 +3696,6 @@
         ":type": "cub-aem-cs/components/container"
        }
       },
-      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       ":itemsOrder": [
        "root"
       ]
@@ -3713,6 +3713,7 @@
         "repo:modifyDate": "2024-04-11T08:41:54Z"
        }
       },
+      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       "classNames": "aem-xf",
       ":items": {
        "root": {
@@ -3736,7 +3737,6 @@
         ":type": "nt:unstructured"
        }
       },
-      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       ":itemsOrder": [
        "root",
        "cq:metadata"
@@ -3755,6 +3755,7 @@
         "repo:modifyDate": "2024-04-11T08:42:29Z"
        }
       },
+      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       "classNames": "aem-xf",
       ":items": {
        "root": {
@@ -3904,7 +3905,6 @@
         ":type": "cub-aem-cs/components/container"
        }
       },
-      ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
       ":itemsOrder": [
        "root"
       ]
@@ -3976,8 +3976,8 @@
    ":type": "wcm/foundation/components/responsivegrid"
   }
  },
- ":type": "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
  ":itemsOrder": [
   "root"
- ]
+ ],
+ ":path": "/cathaybk/personal/event/overview/segment/2026/googler_package"
 }
