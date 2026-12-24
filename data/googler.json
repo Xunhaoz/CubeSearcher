@@ -1,6 +1,9 @@
 {
  "title": "Googler專屬薪轉優惠",
  "lastModifiedDate": 1786524228598,
+ "templateName": "cub-campaign-content-page",
+ "cssClassNames": "cub-campaignpage cub-page page basicpage",
+ "designPath": "/libs/settings/wcm/designs/default",
  "htmlPageItems": [],
  "brandSlug": "",
  "componentsResourceTypes": [
@@ -18,15 +21,14 @@
   "wcm/foundation/components/responsivegrid",
   "cub-aem-cs/components/cub-content/cub-anchormenu/v1/cub-anchormenu"
  ],
- "designPath": "/libs/settings/wcm/designs/default",
- "templateName": "cub-campaign-content-page",
- "cssClassNames": "cub-campaignpage cub-page page basicpage",
  "language": "zh-TW",
  ":type": "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
+ ":hierarchyType": "page",
+ ":path": "/cathaybk/personal/event/overview/segment/2026/googler_package",
  ":items": {
   "root": {
-   "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
    "columnCount": 12,
+   "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
    "columnClassNames": {
     "cub_experiencefragme_2081900506": "aem-GridColumn aem-GridColumn--default--12",
     "cub_experiencefragme_1743536487": "aem-GridColumn aem-GridColumn--default--12",
@@ -52,8 +54,8 @@
       "classNames": "aem-xf",
       ":items": {
        "root": {
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnCount": 12,
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnClassNames": {
          "cub_gascript": "aem-GridColumn aem-GridColumn--default--12"
         },
@@ -90,8 +92,8 @@
       "classNames": "aem-xf",
       ":items": {
        "root": {
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnCount": 12,
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnClassNames": {
          "cub_header": "aem-GridColumn aem-GridColumn--default--12"
         },
@@ -3260,15 +3262,15 @@
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
     "responsivegrid": {
-     "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
      "columnCount": 12,
+     "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
      "columnClassNames": {
       "cub_main": "aem-GridColumn aem-GridColumn--default--12"
      },
      ":items": {
       "cub_main": {
-       "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
        "columnCount": 12,
+       "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
        "columnClassNames": {
         "cub_textb_759010858_": "aem-GridColumn aem-GridColumn--default--12",
         "cub_anchormenu": "aem-GridColumn aem-GridColumn--default--12",
@@ -3453,6 +3455,9 @@
          }
         },
         "cub_linkgroup": {
+         "pageInfo": {
+          "pageTheme": "cathybk"
+         },
          "componentData": {
           "topSpace": 0,
           "anchorKey": "blockname01",
@@ -3461,9 +3466,6 @@
           "imageAlt": null,
           "stages": null,
           "image": null
-         },
-         "pageInfo": {
-          "pageTheme": "cathybk"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-linkgroup/v1/cub-linkgroup"
         },
@@ -3497,6 +3499,9 @@
          ":type": "cub-aem-cs/components/cub-content/cub-textb/v1/cub-textb"
         },
         "cub_linkgroup_copy_1216935210": {
+         "pageInfo": {
+          "pageTheme": "cathybk"
+         },
          "componentData": {
           "topSpace": 0,
           "anchorKey": "blockname05",
@@ -3505,9 +3510,6 @@
           "imageAlt": null,
           "stages": null,
           "image": null
-         },
-         "pageInfo": {
-          "pageTheme": "cathybk"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-linkgroup/v1/cub-linkgroup"
         },
@@ -3522,6 +3524,9 @@
          ":type": "cub-aem-cs/components/cub-content/cub-textb/v1/cub-textb"
         },
         "cub_linkgroup_copy": {
+         "pageInfo": {
+          "pageTheme": "cathybk"
+         },
          "componentData": {
           "topSpace": 0,
           "anchorKey": "blockname02",
@@ -3530,9 +3535,6 @@
           "imageAlt": null,
           "stages": null,
           "image": null
-         },
-         "pageInfo": {
-          "pageTheme": "cathybk"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-linkgroup/v1/cub-linkgroup"
         },
@@ -3603,11 +3605,14 @@
           "hideInSiteMap": "false",
           "navTitle": "Googler專屬薪轉優惠"
          },
-         "mainbButtonText": "查看活動詳情",
          "btnNumber": 1,
+         "mainbButtonText": "查看活動詳情",
          ":type": "cub-aem-cs/components/cub-content/cub-button/v1/cub-button"
         },
         "cub_linkgroup_copy_c_319883186": {
+         "pageInfo": {
+          "pageTheme": "cathybk"
+         },
          "componentData": {
           "topSpace": 0,
           "anchorKey": "blockname04",
@@ -3616,9 +3621,6 @@
           "imageAlt": null,
           "stages": null,
           "image": null
-         },
-         "pageInfo": {
-          "pageTheme": "cathybk"
          },
          ":type": "cub-aem-cs/components/cub-content/cub-linkgroup/v1/cub-linkgroup"
         },
@@ -3678,8 +3680,8 @@
       "classNames": "aem-xf",
       ":items": {
        "root": {
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnCount": 12,
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnClassNames": {
          "cub_htmlscript": "aem-GridColumn aem-GridColumn--default--12"
         },
@@ -3716,8 +3718,8 @@
       "classNames": "aem-xf",
       ":items": {
        "root": {
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnCount": 12,
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnClassNames": {
          "cub_warning": "aem-GridColumn aem-GridColumn--default--12"
         },
@@ -3758,8 +3760,8 @@
       "classNames": "aem-xf",
       ":items": {
        "root": {
-        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnCount": 12,
+        "gridClassNames": "aem-Grid aem-Grid--12 aem-Grid--default--12",
         "columnClassNames": {
          "cub_footer": "aem-GridColumn aem-GridColumn--default--12",
          "separator": "aem-GridColumn aem-GridColumn--default--12"
@@ -3977,7 +3979,5 @@
  },
  ":itemsOrder": [
   "root"
- ],
- ":hierarchyType": "page",
- ":path": "/cathaybk/personal/event/overview/segment/2026/googler_package"
+ ]
 }
