@@ -1,8 +1,9 @@
 {
  "title": "CUBE卡權益方案",
- "templateName": "cub-anchor-page",
  "lastModifiedDate": 1797304736615,
+ "htmlPageItems": [],
  "designPath": "/libs/settings/wcm/designs/default",
+ "templateName": "cub-anchor-page",
  "cssClassNames": "cub-page page basicpage",
  "brandSlug": "",
  "componentsResourceTypes": [
@@ -22,7 +23,6 @@
   "cub-aem-cs/components/cub-content/cub-anchormenu/v1/cub-anchormenu",
   "cub-aem-cs/components/cub-content/cub-tabs/v1/cub-tabs"
  ],
- "htmlPageItems": [],
  "language": "zh-TW",
  ":type": "cub-aem-cs/components/structures/cub-page/v1/cub-page",
  ":items": {
@@ -51,6 +51,7 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -72,8 +73,7 @@
       },
       ":itemsOrder": [
        "root"
-      ],
-      "classNames": "aem-xf"
+      ]
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -89,6 +89,7 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -3240,8 +3241,7 @@
       },
       ":itemsOrder": [
        "root"
-      ],
-      "classNames": "aem-xf"
+      ]
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -3257,6 +3257,7 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -3278,8 +3279,7 @@
       },
       ":itemsOrder": [
        "root"
-      ],
-      "classNames": "aem-xf"
+      ]
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -3528,6 +3528,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -3688,8 +3689,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -3705,6 +3705,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -3798,8 +3799,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -3815,6 +3815,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -4034,8 +4035,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -4051,6 +4051,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -4419,8 +4420,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -4436,6 +4436,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -4902,8 +4903,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -4919,6 +4919,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -5134,8 +5135,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -5151,6 +5151,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -5231,8 +5232,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -5248,6 +5248,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -6000,8 +6001,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -6017,6 +6017,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -6554,8 +6555,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -6571,6 +6571,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -7182,8 +7183,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -7239,6 +7239,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -7399,8 +7400,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -7416,6 +7416,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -7426,10 +7427,10 @@
                  ":items": {
                   "cub_cubelisttitle_co": {
                    "anchorKey": "PXPayPlus",
-                   "mainTitle": "<h3 class=\"text-2xl font-cathay-medium mb-4\" style=\"font-size: 28.0px;\">全支付&nbsp;<img src=\"/content/dam/cub-aem-cs/Image/Personal/product/credit-card/cube-list/treepoint.svg\" width=\"36\" style=\"display: inline;\"></h3>\r\n<p><b>適用期間：2027/1/1~2027/6/30</b></p>\r\n<p>自2024/2/1起於特約商店分期付款消費（含提前結清），僅適用原一般消費0.3%回饋。</p>\r\n<p style=\"color: rgb(74,112,86); font-size: 28.0px; font-weight: bold;\">2%</p>\r\n<p>&nbsp;</p>\r\n<h1><b class=\"text-cathay-green\">電子支付消費專屬回饋</b></h1>\r\n<p><b class=\"text-cathay-orange\">（選定「全支付」方案並以全支付或PXPay綁定CUBE信用卡刷卡消費，方可獲指定消費回饋）</b></p>\r\n<p>&nbsp;</p>\r\n<p><b>&nbsp;</b></p>\r\n",
+                   "mainTitle": "<h3 class=\"text-2xl font-cathay-medium mb-4\" style=\"font-size: 28.0px;\">全支付&nbsp;<img src=\"/content/dam/cub-aem-cs/Image/Personal/product/credit-card/cube-list/treepoint.svg\" width=\"36\" style=\"display: inline;\"></h3>\r\n<p><b>適用期間：2027/1/1~2027/6/30</b></p>\r\n<p>自2024/2/1起於特約商店分期付款消費（含提前結清），僅適用原一般消費0.3%回饋。</p>\r\n<p style=\"color: rgb(74,112,86); font-size: 28.0px; font-weight: bold;\">2%</p>\r\n<p>&nbsp;</p>\r\n<h1><b class=\"text-cathay-green\">全聯與全支付專屬回饋</b></h1>\r\n<p><b class=\"text-cathay-orange\">（選定「全支付」方案並以全支付或PXPay綁定CUBE信用卡刷卡消費，方可獲指定消費回饋，若以CUBE信用卡實體卡或加入PX Pay、全支付以外支付工具支付，恕不提供指定消費回饋）</b></p>\r\n<p>&nbsp;</p>\r\n<p><b>&nbsp;</b></p>\r\n",
                    "paragraphNoticeType": "large",
                    "paragraphNoticeTitle": "注意事項",
-                   "paragraphNoticeContent": "<ol class=\"ps-[29px] list-disc my-4\">\r\n<li>「全支付」權益方案適用期間： 2027/1/1-2027/6/30。<span style=\"font-size: 12.0pt; font-family: Calibri , sans-serif;\">CUBE</span>信用卡權益方案每正卡人每日限變更一次，附卡適用方案依正卡持卡人設定為準。<ol style=\"margin-top: 0.0cm;\" start=\"1\" type=\"1\">\r\n</ol>\r\n</li>\r\n<li>本活動僅限以全支付或PXPay綁定CUBE信用卡付款消費，各店家適用之支付方式不同，詳見各指定通路之活動說明。</li>\r\n<li>正卡人於指定通路以適用之支付方式（全支付或PXPay）綁定CUBE信用卡付款，得同時適用本活動與【小樹點（信用卡）立即折抵】，當次消費之回饋點數以折抵後實際刷卡金額計算，非以原始消費金額計算。</li>\r\n<li>「全支付」權益方案屆期時，本行系統將於2027/7/1 00:00～02:00為正卡人自動切換為「集精選」權益方案，若當日有切換權益需求，請於02:00後進行切換。</li>\r\n<li>「全支付」權益方案不分權益分級等級統一享全支付國內指定合作通路消費2%小樹點(信用卡)回饋。</li>\r\n<li>除本行已公告一般消費排除項目外，以下消費品項亦不列入本活動回饋計算：全支付刷卡繳稅、繳費、跨境支付及全支付儲值（含信用卡儲值、現金儲值、銀行帳戶儲值等）、公益捐款及乘車碼服務、菸酒、代收代售、一歲以下嬰兒奶粉、購買紙本/電子禮券、福利卡兌換或加贈商品、官網/賣場/DM標示或公告之指定排除商品等消費，以及排除全支付所公告不適用之消費項目。</li>\r\n<li><b class=\"text-cathay-green\">自2024/02/01起於特約商店分期付款消費不適用各權益方案之「指定消費」回饋（含提前結清），僅適用原一般消費0.3%回饋。</b></li>\r\n<li><b class=\"text-cathay-green\">2026/1/1起，CUBE信用卡每月指定消費之累計消費金額以「消費日當日信用額度」加計新臺幣50萬元為限。持卡人因信用額度異動，致當月份有不同之消費日當日信用額度時，其調整後金額上限，不溯及適用至當月已核發小樹點(信用卡)之消費，超出此限額之消費如屬一般消費，仍適用一般消費0.3%回饋。自2027年3月1日起，CUBE信用卡每月適用權益方案回饋之指定消費金額上限，由「消費日當日信用額度加計新臺幣50萬元」調整為「消費日當日信用額度加計新臺幣20萬元」，詳細內容請參閱<a target=\"_blank\" href=\"https://www.cathay-cube.com.tw/cathaybk/personal/about/news/announcement/announcement/2026/1215\" class=\"text-cathay-orange cursor-pointer underline hover:text-cathay-greenDark\" rel=\"noopener noreferrer\">本行官網公告</a></b>。正、附卡信用額度與溢繳金額合併計算。持卡人當月回饋之小樹點（信用卡）總額，以本行最終檢核之結果為準，持卡人同意本行得逕行扣回逾發之小樹點（信用卡）。若點數扣回作業執行時持卡人已將點數使用完畢，將改以1點小樹點(信用卡)等值NT$1之價值入信用卡帳單，持卡人仍應繳納。</li>\r\n<li>持卡人於網路商店購物時，應注意是否為跨境交易。凡特約商店所在地登記為國外者或交易（含辦理退款）之貨幣非為新臺幣者，交易須收取國外交易手續費，相關費用依信用卡約定條款第十六條國外交易授權結匯辦理，且非屬本活動所適用之指定消費範圍，請參閱本行信用卡約定條款約定。註：網頁以「tw」為網域名稱者，或於我國有設立分公司者，並非當然屬於我國境內特約商店，持卡人仍須注意是否為跨境交易。</li>\r\n<li>若有任何因為電腦、網路、電話、技術或不可歸責於本行之事由，而使持卡人之交易紀錄有遺失、錯誤、無法辨識或毀損情況，本行不負任何法律責任，持卡人亦不得因此異議。</li>\r\n<li>本權益方案之相關活動辦法、未盡事項或變更，悉依本行/全支付/各合作店家規定及解釋為準。</li>\r\n<li>本行與全支付保留活動修改、變更及終止之權利，並於本行網站公告。</li>\r\n</ol>\r\n<p><b class=\"text-cathay-green\">&nbsp;</b></p>\r\n<p><b class=\"text-cathay-green\">&nbsp;</b></p>\r\n<p><b class=\"text-cathay-green\">&nbsp;</b></p>\r\n<p>&nbsp;</p>\r\n",
+                   "paragraphNoticeContent": "<ol class=\"ps-[29px] list-disc my-4\">\r\n<li>「全支付」權益方案適用期間： 2027/1/1-2027/6/30。<span style=\"font-size: 12.0pt; font-family: Calibri , sans-serif;\">CUBE</span>信用卡權益方案每正卡人每日限變更一次，附卡適用方案依正卡持卡人設定為準。<ol style=\"margin-top: 0.0cm;\" start=\"1\" type=\"1\">\r\n</ol>\r\n</li>\r\n<li>本活動僅限以全支付或PXPay綁定CUBE信用卡付款消費，各店家適用之支付方式不同，詳見各指定通路之活動說明。若以實體卡或加入PX Pay、全支付以外支付工具支付，恕不提供指定消費回饋。</li>\r\n<li>正卡人於指定通路以適用之支付方式（全支付或PXPay）綁定CUBE信用卡付款，得同時適用本活動與【小樹點（信用卡）立即折抵】，當次消費之回饋點數以折抵後實際刷卡金額計算，非以原始消費金額計算。</li>\r\n<li>「全支付」權益方案屆期時，本行系統將於2027/7/1 00:00～02:00為正卡人自動切換為「集精選」權益方案，若當日有切換權益需求，請於02:00後進行切換。</li>\r\n<li>「全支付」權益方案不分權益分級等級統一享全支付國內指定合作通路消費2%小樹點(信用卡)回饋。</li>\r\n<li>除本行已公告一般消費排除項目外，以下消費品項亦不列入本活動回饋計算：全支付刷卡繳稅、繳費、跨境支付及全支付儲值（含信用卡儲值、現金儲值、銀行帳戶儲值等）、公益捐款及乘車碼服務、菸酒、代收代售、一歲以下嬰兒奶粉、購買紙本/電子禮券、福利卡兌換或加贈商品、官網/賣場/DM標示或公告之指定排除商品等消費，以及排除全支付所公告不適用之消費項目。</li>\r\n<li><b class=\"text-cathay-green\">自2024/02/01起於特約商店分期付款消費不適用各權益方案之「指定消費」回饋（含提前結清），僅適用原一般消費0.3%回饋。</b></li>\r\n<li><b class=\"text-cathay-green\">2026/1/1起，CUBE信用卡每月指定消費之累計消費金額以「消費日當日信用額度」加計新臺幣50萬元為限。持卡人因信用額度異動，致當月份有不同之消費日當日信用額度時，其調整後金額上限，不溯及適用至當月已核發小樹點(信用卡)之消費，超出此限額之消費如屬一般消費，仍適用一般消費0.3%回饋。自2027年3月1日起，CUBE信用卡每月適用權益方案回饋之指定消費金額上限，由「消費日當日信用額度加計新臺幣50萬元」調整為「消費日當日信用額度加計新臺幣20萬元」，詳細內容請參閱<a target=\"_blank\" href=\"https://www.cathay-cube.com.tw/cathaybk/personal/about/news/announcement/announcement/2026/1215\" class=\"text-cathay-orange cursor-pointer underline hover:text-cathay-greenDark\" rel=\"noopener noreferrer\">本行官網公告</a></b>。正、附卡信用額度與溢繳金額合併計算。持卡人當月回饋之小樹點（信用卡）總額，以本行最終檢核之結果為準，持卡人同意本行得逕行扣回逾發之小樹點（信用卡）。若點數扣回作業執行時持卡人已將點數使用完畢，將改以1點小樹點(信用卡)等值NT$1之價值入信用卡帳單，持卡人仍應繳納。</li>\r\n<li>持卡人於網路商店購物時，應注意是否為跨境交易。凡特約商店所在地登記為國外者或交易（含辦理退款）之貨幣非為新臺幣者，交易須收取國外交易手續費，相關費用依信用卡約定條款第十六條國外交易授權結匯辦理，且非屬本活動所適用之指定消費範圍，請參閱本行信用卡約定條款約定。註：網頁以「tw」為網域名稱者，或於我國有設立分公司者，並非當然屬於我國境內特約商店，持卡人仍須注意是否為跨境交易。</li>\r\n<li>若有任何因為電腦、網路、電話、技術或不可歸責於本行之事由，而使持卡人之交易紀錄有遺失、錯誤、無法辨識或毀損情況，本行不負任何法律責任，持卡人亦不得因此異議。</li>\r\n<li>本權益方案之相關活動辦法、未盡事項或變更，悉依本行/全支付/各合作店家規定及解釋為準。</li>\r\n<li>本行與全支付保留活動修改、變更及終止之權利，並於本行網站公告。</li>\r\n</ol>\r\n<p><b class=\"text-cathay-green\">&nbsp;</b></p>\r\n<p><b class=\"text-cathay-green\">&nbsp;</b></p>\r\n<p><b class=\"text-cathay-green\">&nbsp;</b></p>\r\n<p>&nbsp;</p>\r\n",
                    "topSpace": 100,
                    ":type": "cub-aem-cs/components/cub-content/cub-cubelisttitle/v1/cub-cubelisttitle",
                    ":items": {
@@ -7513,8 +7514,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -7530,6 +7530,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -7744,8 +7745,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -7761,6 +7761,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -8128,8 +8129,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -8145,6 +8145,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -8649,8 +8650,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -8666,6 +8666,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -8837,8 +8838,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -8854,6 +8854,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -8934,8 +8935,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -8951,6 +8951,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -9456,8 +9457,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -9473,6 +9473,7 @@
                 }
                },
                ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+               "classNames": "aem-xf",
                ":items": {
                 "root": {
                  "columnCount": 12,
@@ -10113,8 +10114,7 @@
                ":itemsOrder": [
                 "root",
                 "cq:metadata"
-               ],
-               "classNames": "aem-xf"
+               ]
               },
               ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
              },
@@ -10190,6 +10190,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -10350,8 +10351,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -10367,6 +10367,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -10460,8 +10461,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -10477,6 +10477,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -10696,8 +10697,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -10713,6 +10713,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -11081,8 +11082,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -11098,6 +11098,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -11564,8 +11565,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -11581,6 +11581,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -11796,8 +11797,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -11813,6 +11813,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -11893,8 +11894,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -11910,6 +11910,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -12662,8 +12663,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -12679,6 +12679,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -13216,8 +13217,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -13233,6 +13233,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -13844,8 +13845,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -13901,6 +13901,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -14061,8 +14062,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -14078,6 +14078,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -14088,10 +14089,10 @@
                 ":items": {
                  "cub_cubelisttitle_co": {
                   "anchorKey": "PXPayPlus",
-                  "mainTitle": "<h3 class=\"text-2xl font-cathay-medium mb-4\" style=\"font-size: 28.0px;\">全支付&nbsp;<img src=\"/content/dam/cub-aem-cs/Image/Personal/product/credit-card/cube-list/treepoint.svg\" width=\"36\" style=\"display: inline;\"></h3>\r\n<p><b>適用期間：2027/1/1~2027/6/30</b></p>\r\n<p>自2024/2/1起於特約商店分期付款消費（含提前結清），僅適用原一般消費0.3%回饋。</p>\r\n<p style=\"color: rgb(74,112,86); font-size: 28.0px; font-weight: bold;\">2%</p>\r\n<p>&nbsp;</p>\r\n<h1><b class=\"text-cathay-green\">電子支付消費專屬回饋</b></h1>\r\n<p><b class=\"text-cathay-orange\">（選定「全支付」方案並以全支付或PXPay綁定CUBE信用卡刷卡消費，方可獲指定消費回饋）</b></p>\r\n<p>&nbsp;</p>\r\n<p><b>&nbsp;</b></p>\r\n",
+                  "mainTitle": "<h3 class=\"text-2xl font-cathay-medium mb-4\" style=\"font-size: 28.0px;\">全支付&nbsp;<img src=\"/content/dam/cub-aem-cs/Image/Personal/product/credit-card/cube-list/treepoint.svg\" width=\"36\" style=\"display: inline;\"></h3>\r\n<p><b>適用期間：2027/1/1~2027/6/30</b></p>\r\n<p>自2024/2/1起於特約商店分期付款消費（含提前結清），僅適用原一般消費0.3%回饋。</p>\r\n<p style=\"color: rgb(74,112,86); font-size: 28.0px; font-weight: bold;\">2%</p>\r\n<p>&nbsp;</p>\r\n<h1><b class=\"text-cathay-green\">全聯與全支付專屬回饋</b></h1>\r\n<p><b class=\"text-cathay-orange\">（選定「全支付」方案並以全支付或PXPay綁定CUBE信用卡刷卡消費，方可獲指定消費回饋，若以CUBE信用卡實體卡或加入PX Pay、全支付以外支付工具支付，恕不提供指定消費回饋）</b></p>\r\n<p>&nbsp;</p>\r\n<p><b>&nbsp;</b></p>\r\n",
                   "paragraphNoticeType": "large",
                   "paragraphNoticeTitle": "注意事項",
-                  "paragraphNoticeContent": "<ol class=\"ps-[29px] list-disc my-4\">\r\n<li>「全支付」權益方案適用期間： 2027/1/1-2027/6/30。<span style=\"font-size: 12.0pt; font-family: Calibri , sans-serif;\">CUBE</span>信用卡權益方案每正卡人每日限變更一次，附卡適用方案依正卡持卡人設定為準。<ol style=\"margin-top: 0.0cm;\" start=\"1\" type=\"1\">\r\n</ol>\r\n</li>\r\n<li>本活動僅限以全支付或PXPay綁定CUBE信用卡付款消費，各店家適用之支付方式不同，詳見各指定通路之活動說明。</li>\r\n<li>正卡人於指定通路以適用之支付方式（全支付或PXPay）綁定CUBE信用卡付款，得同時適用本活動與【小樹點（信用卡）立即折抵】，當次消費之回饋點數以折抵後實際刷卡金額計算，非以原始消費金額計算。</li>\r\n<li>「全支付」權益方案屆期時，本行系統將於2027/7/1 00:00～02:00為正卡人自動切換為「集精選」權益方案，若當日有切換權益需求，請於02:00後進行切換。</li>\r\n<li>「全支付」權益方案不分權益分級等級統一享全支付國內指定合作通路消費2%小樹點(信用卡)回饋。</li>\r\n<li>除本行已公告一般消費排除項目外，以下消費品項亦不列入本活動回饋計算：全支付刷卡繳稅、繳費、跨境支付及全支付儲值（含信用卡儲值、現金儲值、銀行帳戶儲值等）、公益捐款及乘車碼服務、菸酒、代收代售、一歲以下嬰兒奶粉、購買紙本/電子禮券、福利卡兌換或加贈商品、官網/賣場/DM標示或公告之指定排除商品等消費，以及排除全支付所公告不適用之消費項目。</li>\r\n<li><b class=\"text-cathay-green\">自2024/02/01起於特約商店分期付款消費不適用各權益方案之「指定消費」回饋（含提前結清），僅適用原一般消費0.3%回饋。</b></li>\r\n<li><b class=\"text-cathay-green\">2026/1/1起，CUBE信用卡每月指定消費之累計消費金額以「消費日當日信用額度」加計新臺幣50萬元為限。持卡人因信用額度異動，致當月份有不同之消費日當日信用額度時，其調整後金額上限，不溯及適用至當月已核發小樹點(信用卡)之消費，超出此限額之消費如屬一般消費，仍適用一般消費0.3%回饋。自2027年3月1日起，CUBE信用卡每月適用權益方案回饋之指定消費金額上限，由「消費日當日信用額度加計新臺幣50萬元」調整為「消費日當日信用額度加計新臺幣20萬元」，詳細內容請參閱<a target=\"_blank\" href=\"https://www.cathay-cube.com.tw/cathaybk/personal/about/news/announcement/announcement/2026/1215\" class=\"text-cathay-orange cursor-pointer underline hover:text-cathay-greenDark\" rel=\"noopener noreferrer\">本行官網公告</a></b>。正、附卡信用額度與溢繳金額合併計算。持卡人當月回饋之小樹點（信用卡）總額，以本行最終檢核之結果為準，持卡人同意本行得逕行扣回逾發之小樹點（信用卡）。若點數扣回作業執行時持卡人已將點數使用完畢，將改以1點小樹點(信用卡)等值NT$1之價值入信用卡帳單，持卡人仍應繳納。</li>\r\n<li>持卡人於網路商店購物時，應注意是否為跨境交易。凡特約商店所在地登記為國外者或交易（含辦理退款）之貨幣非為新臺幣者，交易須收取國外交易手續費，相關費用依信用卡約定條款第十六條國外交易授權結匯辦理，且非屬本活動所適用之指定消費範圍，請參閱本行信用卡約定條款約定。註：網頁以「tw」為網域名稱者，或於我國有設立分公司者，並非當然屬於我國境內特約商店，持卡人仍須注意是否為跨境交易。</li>\r\n<li>若有任何因為電腦、網路、電話、技術或不可歸責於本行之事由，而使持卡人之交易紀錄有遺失、錯誤、無法辨識或毀損情況，本行不負任何法律責任，持卡人亦不得因此異議。</li>\r\n<li>本權益方案之相關活動辦法、未盡事項或變更，悉依本行/全支付/各合作店家規定及解釋為準。</li>\r\n<li>本行與全支付保留活動修改、變更及終止之權利，並於本行網站公告。</li>\r\n</ol>\r\n<p><b class=\"text-cathay-green\">&nbsp;</b></p>\r\n<p><b class=\"text-cathay-green\">&nbsp;</b></p>\r\n<p><b class=\"text-cathay-green\">&nbsp;</b></p>\r\n<p>&nbsp;</p>\r\n",
+                  "paragraphNoticeContent": "<ol class=\"ps-[29px] list-disc my-4\">\r\n<li>「全支付」權益方案適用期間： 2027/1/1-2027/6/30。<span style=\"font-size: 12.0pt; font-family: Calibri , sans-serif;\">CUBE</span>信用卡權益方案每正卡人每日限變更一次，附卡適用方案依正卡持卡人設定為準。<ol style=\"margin-top: 0.0cm;\" start=\"1\" type=\"1\">\r\n</ol>\r\n</li>\r\n<li>本活動僅限以全支付或PXPay綁定CUBE信用卡付款消費，各店家適用之支付方式不同，詳見各指定通路之活動說明。若以實體卡或加入PX Pay、全支付以外支付工具支付，恕不提供指定消費回饋。</li>\r\n<li>正卡人於指定通路以適用之支付方式（全支付或PXPay）綁定CUBE信用卡付款，得同時適用本活動與【小樹點（信用卡）立即折抵】，當次消費之回饋點數以折抵後實際刷卡金額計算，非以原始消費金額計算。</li>\r\n<li>「全支付」權益方案屆期時，本行系統將於2027/7/1 00:00～02:00為正卡人自動切換為「集精選」權益方案，若當日有切換權益需求，請於02:00後進行切換。</li>\r\n<li>「全支付」權益方案不分權益分級等級統一享全支付國內指定合作通路消費2%小樹點(信用卡)回饋。</li>\r\n<li>除本行已公告一般消費排除項目外，以下消費品項亦不列入本活動回饋計算：全支付刷卡繳稅、繳費、跨境支付及全支付儲值（含信用卡儲值、現金儲值、銀行帳戶儲值等）、公益捐款及乘車碼服務、菸酒、代收代售、一歲以下嬰兒奶粉、購買紙本/電子禮券、福利卡兌換或加贈商品、官網/賣場/DM標示或公告之指定排除商品等消費，以及排除全支付所公告不適用之消費項目。</li>\r\n<li><b class=\"text-cathay-green\">自2024/02/01起於特約商店分期付款消費不適用各權益方案之「指定消費」回饋（含提前結清），僅適用原一般消費0.3%回饋。</b></li>\r\n<li><b class=\"text-cathay-green\">2026/1/1起，CUBE信用卡每月指定消費之累計消費金額以「消費日當日信用額度」加計新臺幣50萬元為限。持卡人因信用額度異動，致當月份有不同之消費日當日信用額度時，其調整後金額上限，不溯及適用至當月已核發小樹點(信用卡)之消費，超出此限額之消費如屬一般消費，仍適用一般消費0.3%回饋。自2027年3月1日起，CUBE信用卡每月適用權益方案回饋之指定消費金額上限，由「消費日當日信用額度加計新臺幣50萬元」調整為「消費日當日信用額度加計新臺幣20萬元」，詳細內容請參閱<a target=\"_blank\" href=\"https://www.cathay-cube.com.tw/cathaybk/personal/about/news/announcement/announcement/2026/1215\" class=\"text-cathay-orange cursor-pointer underline hover:text-cathay-greenDark\" rel=\"noopener noreferrer\">本行官網公告</a></b>。正、附卡信用額度與溢繳金額合併計算。持卡人當月回饋之小樹點（信用卡）總額，以本行最終檢核之結果為準，持卡人同意本行得逕行扣回逾發之小樹點（信用卡）。若點數扣回作業執行時持卡人已將點數使用完畢，將改以1點小樹點(信用卡)等值NT$1之價值入信用卡帳單，持卡人仍應繳納。</li>\r\n<li>持卡人於網路商店購物時，應注意是否為跨境交易。凡特約商店所在地登記為國外者或交易（含辦理退款）之貨幣非為新臺幣者，交易須收取國外交易手續費，相關費用依信用卡約定條款第十六條國外交易授權結匯辦理，且非屬本活動所適用之指定消費範圍，請參閱本行信用卡約定條款約定。註：網頁以「tw」為網域名稱者，或於我國有設立分公司者，並非當然屬於我國境內特約商店，持卡人仍須注意是否為跨境交易。</li>\r\n<li>若有任何因為電腦、網路、電話、技術或不可歸責於本行之事由，而使持卡人之交易紀錄有遺失、錯誤、無法辨識或毀損情況，本行不負任何法律責任，持卡人亦不得因此異議。</li>\r\n<li>本權益方案之相關活動辦法、未盡事項或變更，悉依本行/全支付/各合作店家規定及解釋為準。</li>\r\n<li>本行與全支付保留活動修改、變更及終止之權利，並於本行網站公告。</li>\r\n</ol>\r\n<p><b class=\"text-cathay-green\">&nbsp;</b></p>\r\n<p><b class=\"text-cathay-green\">&nbsp;</b></p>\r\n<p><b class=\"text-cathay-green\">&nbsp;</b></p>\r\n<p>&nbsp;</p>\r\n",
                   "topSpace": 100,
                   ":type": "cub-aem-cs/components/cub-content/cub-cubelisttitle/v1/cub-cubelisttitle",
                   ":items": {
@@ -14175,8 +14176,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -14192,6 +14192,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -14406,8 +14407,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -14423,6 +14423,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -14790,8 +14791,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -14807,6 +14807,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -15311,8 +15312,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -15328,6 +15328,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -15499,8 +15500,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -15516,6 +15516,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -15596,8 +15597,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -15613,6 +15613,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -16118,8 +16119,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -16135,6 +16135,7 @@
                }
               },
               ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+              "classNames": "aem-xf",
               ":items": {
                "root": {
                 "columnCount": 12,
@@ -16775,8 +16776,7 @@
               ":itemsOrder": [
                "root",
                "cq:metadata"
-              ],
-              "classNames": "aem-xf"
+              ]
              },
              ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
             },
@@ -16845,6 +16845,7 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -16870,8 +16871,7 @@
       ":itemsOrder": [
        "root",
        "cq:metadata"
-      ],
-      "classNames": "aem-xf"
+      ]
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
@@ -16887,6 +16887,7 @@
        }
       },
       ":type": "core/wcm/components/experiencefragment/v2/experiencefragment",
+      "classNames": "aem-xf",
       ":items": {
        "root": {
         "columnCount": 12,
@@ -17037,8 +17038,7 @@
       },
       ":itemsOrder": [
        "root"
-      ],
-      "classNames": "aem-xf"
+      ]
      },
      ":type": "cub-aem-cs/components/cub-content/cub-experiencefragment/v1/cub-experiencefragment"
     },
