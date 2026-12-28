@@ -1,6 +1,9 @@
 {
  "title": "Googler專屬薪轉優惠",
+ "templateName": "cub-campaign-content-page",
  "lastModifiedDate": 1786524228598,
+ "designPath": "/libs/settings/wcm/designs/default",
+ "cssClassNames": "cub-campaignpage cub-page page basicpage",
  "brandSlug": "",
  "componentsResourceTypes": [
   "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
@@ -18,9 +21,6 @@
   "cub-aem-cs/components/cub-content/cub-anchormenu/v1/cub-anchormenu"
  ],
  "htmlPageItems": [],
- "designPath": "/libs/settings/wcm/designs/default",
- "cssClassNames": "cub-campaignpage cub-page page basicpage",
- "templateName": "cub-campaign-content-page",
  "language": "zh-TW",
  ":type": "cub-aem-cs/components/structures/cub-campaignpage/v1/cub-campaignpage",
  ":items": {
@@ -3603,8 +3603,8 @@
           "hideInSiteMap": "false",
           "navTitle": "Googler專屬薪轉優惠"
          },
-         "btnNumber": 1,
          "mainbButtonText": "查看活動詳情",
+         "btnNumber": 1,
          ":type": "cub-aem-cs/components/cub-content/cub-button/v1/cub-button"
         },
         "cub_linkgroup_copy_c_319883186": {
@@ -3862,6 +3862,7 @@
             "alt": null
            }
           },
+          "alphaDomain": "www.cathaybk.com.tw",
           "socialMedias": [
            {
             "jcr:primaryType": "nt:unstructured",
@@ -3892,7 +3893,6 @@
             "text": "Linkedin"
            }
           ],
-          "alphaDomain": "www.cathaybk.com.tw",
           ":type": "cub-aem-cs/components/cub-content/cub-footer/v1/cub-footer"
          }
         },
