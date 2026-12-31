@@ -1367,7 +1367,7 @@
                   "e5006163-5795-49d1-97ba-4653145411d1"
                  ],
                  "jcr:created": 1717145320430,
-                 "cq:lastModified": 1708938975578,
+                 "cq:lastModified": 1798702421533,
                  "jcr:baseVersion": "e5006163-5795-49d1-97ba-4653145411d1",
                  "jcr:isCheckedOut": true,
                  "jcr:uuid": "85795e91-cb63-4160-800f-d073fb1816ec",
@@ -1394,7 +1394,7 @@
                    ],
                    "jcr:created": 1717145320273,
                    "pwaDisplay": "standalone",
-                   "cq:lastModified": 1786426407140,
+                   "cq:lastModified": 1798613235032,
                    "jcr:description": " ",
                    "pwaCachestrategy": "staleWhileRevalidate",
                    "jcr:baseVersion": "6925ba67-6da4-44c1-a31a-dd369dd5aea5",
@@ -1410,36 +1410,35 @@
                   "children": []
                  },
                  {
-                  "pagePath": "/content/cub-aem-cs/header/personal/product/wealth/calculate",
+                  "pagePath": "/content/cub-aem-cs/header/personal/product/wealth/evip",
                   "pageProperties": {
                    "jcr:primaryType": "cq:PageContent",
                    "jcr:mixinTypes": [
-                    "cq:ReplicationStatus2",
                     "mix:lockable",
-                    "mix:versionable"
+                    "mix:versionable",
+                    "cq:ReplicationStatus2"
                    ],
-                   "jcr:title": "理財規劃試算",
-                   "cq:isDelivered": true,
-                   "jcr:versionHistory": "9e156eaf-fa4e-486d-a9bb-6a3427a71d9c",
+                   "jcr:title": "菁鑽EVIP權益",
+                   "jcr:versionHistory": "8822fda6-354a-47b5-b6f8-066347234ce5",
                    "pwaOrientation": "any",
                    "cq:template": "/conf/cub-aem-cs/settings/wcm/templates/cub-header-page",
                    "enable": "false",
                    "jcr:predecessors": [
-                    "8094bdc4-eac9-4171-b670-ee79406109b7"
+                    "fc4034cc-f12a-4a8e-b163-27277d86617a"
                    ],
-                   "jcr:created": 1717145320290,
+                   "jcr:created": 1789443176176,
                    "pwaDisplay": "standalone",
-                   "cq:lastModified": 1786426393828,
+                   "cq:lastModified": 1798702392272,
                    "jcr:description": " ",
                    "pwaCachestrategy": "staleWhileRevalidate",
-                   "jcr:baseVersion": "8094bdc4-eac9-4171-b670-ee79406109b7",
+                   "jcr:baseVersion": "fc4034cc-f12a-4a8e-b163-27277d86617a",
                    "jcr:isCheckedOut": true,
-                   "jcr:uuid": "3e1b8d5b-a368-473b-a957-8e773b9c0f82",
-                   "scheduledate": 1786431609270,
-                   "linkpath": "/content/cub-aem-cs/zh-tw/cathaybk/personal/product/wealth/calculation",
+                   "jcr:uuid": "05fb56a3-3c59-407a-9f5f-ebf1fcd8e66f",
+                   "scheduledate": 1798700458765,
+                   "linkpath": "/content/cub-aem-cs/zh-tw/cathaybk/personal/product/wealth/vip/evip",
                    "sling:resourceType": "cub-aem-cs/components/structures/cub-headerpage/v1/cub-headerpage",
                    "initiatorId": "97656",
-                   "communicationid": "00005202601895",
+                   "communicationid": "00005202603028",
                    "hideInSiteMap": "false"
                   },
                   "children": []
@@ -1550,6 +1549,41 @@
                   "children": []
                  },
                  {
+                  "pagePath": "/content/cub-aem-cs/header/personal/product/wealth/calculate",
+                  "pageProperties": {
+                   "jcr:primaryType": "cq:PageContent",
+                   "jcr:mixinTypes": [
+                    "cq:ReplicationStatus2",
+                    "mix:lockable",
+                    "mix:versionable"
+                   ],
+                   "jcr:title": "理財規劃試算",
+                   "cq:isDelivered": true,
+                   "jcr:versionHistory": "9e156eaf-fa4e-486d-a9bb-6a3427a71d9c",
+                   "pwaOrientation": "any",
+                   "cq:template": "/conf/cub-aem-cs/settings/wcm/templates/cub-header-page",
+                   "enable": "false",
+                   "jcr:predecessors": [
+                    "8094bdc4-eac9-4171-b670-ee79406109b7"
+                   ],
+                   "jcr:created": 1717145320290,
+                   "pwaDisplay": "standalone",
+                   "cq:lastModified": 1798702421533,
+                   "jcr:description": " ",
+                   "pwaCachestrategy": "staleWhileRevalidate",
+                   "jcr:baseVersion": "8094bdc4-eac9-4171-b670-ee79406109b7",
+                   "jcr:isCheckedOut": true,
+                   "jcr:uuid": "3e1b8d5b-a368-473b-a957-8e773b9c0f82",
+                   "scheduledate": 1786431609270,
+                   "linkpath": "/content/cub-aem-cs/zh-tw/cathaybk/personal/product/wealth/calculation",
+                   "sling:resourceType": "cub-aem-cs/components/structures/cub-headerpage/v1/cub-headerpage",
+                   "initiatorId": "97656",
+                   "communicationid": "00005202601895",
+                   "hideInSiteMap": "false"
+                  },
+                  "children": []
+                 },
+                 {
                   "pagePath": "/content/cub-aem-cs/header/personal/product/wealth/cnyes",
                   "pageProperties": {
                    "jcr:primaryType": "cq:PageContent",
@@ -1638,35 +1672,6 @@
                    "jcr:uuid": "842355f0-05f7-4c08-b7f6-b99002c19a79",
                    "linkpath": "https://www.cathaybk.com.tw/cathaybk/promo/event/investment/RetireEasy/index.html",
                    "sling:resourceType": "cub-aem-cs/components/structures/cub-headerpage/v1/cub-headerpage",
-                   "hideInSiteMap": "false"
-                  },
-                  "children": []
-                 },
-                 {
-                  "pagePath": "/content/cub-aem-cs/header/personal/product/wealth/evip",
-                  "pageProperties": {
-                   "jcr:primaryType": "cq:PageContent",
-                   "jcr:mixinTypes": [
-                    "mix:lockable",
-                    "mix:versionable"
-                   ],
-                   "jcr:title": "資產管理專區",
-                   "jcr:versionHistory": "8822fda6-354a-47b5-b6f8-066347234ce5",
-                   "cq:template": "/conf/cub-aem-cs/settings/wcm/templates/cub-header-page",
-                   "enable": "false",
-                   "jcr:predecessors": [
-                    "fc4034cc-f12a-4a8e-b163-27277d86617a"
-                   ],
-                   "jcr:created": 1789443176176,
-                   "cq:lastModified": 1789442444060,
-                   "jcr:description": " ",
-                   "jcr:baseVersion": "fc4034cc-f12a-4a8e-b163-27277d86617a",
-                   "jcr:isCheckedOut": true,
-                   "jcr:uuid": "05fb56a3-3c59-407a-9f5f-ebf1fcd8e66f",
-                   "linkpath": "/content/cub-aem-cs/zh-tw/cathaybk/personal/product/wealth/vip/evip",
-                   "sling:resourceType": "cub-aem-cs/components/structures/cub-headerpage/v1/cub-headerpage",
-                   "initiatorId": "97656",
-                   "communicationid": "00005202602208",
                    "hideInSiteMap": "false"
                   },
                   "children": []
